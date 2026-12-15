@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/*
+ * Palet dari kain Batik Patrakomala (aturan 60-30-10):
+ * 60% latar gelap kain, 30% teks krem, 10% aksen koral (bunga) + hijau (daun).
+ */
+@theme inline {
+  --color-ink: #131507;
+  --color-page: #1b1d10;
+  --color-card: #22251a;
+  --color-line: #3a3d2f;
+  --color-coral: #f4664b;
+  --color-cream: #f7f5ef;
+  --color-muted: #a3a694;
+  --color-sage: #9bcc8a;
+  --color-rust: #9a4b34;
+  --font-sans: var(--font-space-mono), ui-monospace, monospace;
+  --font-mono: var(--font-space-mono), ui-monospace, monospace;
+  --font-label: var(--font-courier-prime), ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-cream);
+}
+
+/*
+ * Jarak tulisan untuk semua halaman, setara kelas tracking-wide + leading-relaxed.
+ * Ditaruh di @layer base supaya kelas utilitas di komponen (misalnya leading-[1.05]
+ * pada nama besar di Beranda) tetap bisa menimpanya.
+ */
+@layer base {
+  body {
+    letter-spacing: 0.075em;
+    line-height: 1.625;
+  }
+  /* Label icon bar tetap rapat: ruangnya sempit di HP 360 px */
+  header nav {
+    letter-spacing: normal;
+  }
+}
+
+/* Kursor ketik Beranda: berkedip saat jeda */
+@keyframes caret-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+.caret-blink {
+  animation: caret-blink 1s step-end infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .caret-blink {
+    animation: none;
+  }
+}

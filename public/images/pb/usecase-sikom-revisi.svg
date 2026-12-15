@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#222" stroke-width="1.4"/></marker><marker id="tri" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto"><path d="M1 1 L15 8 L1 15 Z" fill="#fff" stroke="#222" stroke-width="1.4"/></marker></defs>
+<rect width="1200" height="880" fill="#fff"/>
+<rect x="230" y="30" width="745" height="820" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="244" y="54" font-size="15" font-weight="bold" fill="#222">SIKOM</text>
+<text x="302" y="54" font-size="12.5" fill="#555">Sistem Informasi Manajemen Kegiatan dan Organisasi Mahasiswa</text>
+<ellipse cx="380" cy="110" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="380" y="115" font-size="14" text-anchor="middle" fill="#111">Mencari organisasi</text>
+<ellipse cx="380" cy="225" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="380" y="230" font-size="14" text-anchor="middle" fill="#111">Mendaftar organisasi</text>
+<ellipse cx="380" cy="370" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="380" y="375" font-size="14" text-anchor="middle" fill="#111">Mendaftar kegiatan</text>
+<ellipse cx="380" cy="485" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="380" y="490" font-size="14" text-anchor="middle" fill="#111">Konfirmasi pembayaran</text>
+<ellipse cx="380" cy="650" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="380" y="647" font-size="14" text-anchor="middle" fill="#111">Melihat pengumuman</text>
+<text x="380" y="663" font-size="14" text-anchor="middle" fill="#111">&amp; notifikasi</text>
+<ellipse cx="600" cy="450" rx="58" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="600" y="455" font-size="14" text-anchor="middle" fill="#111">Login</text>
+<ellipse cx="820" cy="110" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="820" y="115" font-size="14" text-anchor="middle" fill="#111">Mengelola data anggota</text>
+<ellipse cx="820" cy="215" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="820" y="220" font-size="14" text-anchor="middle" fill="#111">Mengelola data kegiatan</text>
+<ellipse cx="820" cy="320" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="820" y="325" font-size="14" text-anchor="middle" fill="#111">Memverifikasi pembayaran</text>
+<ellipse cx="820" cy="425" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="820" y="422" font-size="14" text-anchor="middle" fill="#111">Mengelola pengumuman</text>
+<text x="820" y="438" font-size="14" text-anchor="middle" fill="#111">&amp; notifikasi</text>
+<ellipse cx="820" cy="650" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="820" y="647" font-size="14" text-anchor="middle" fill="#111">Mengelola laporan</text>
+<text x="820" y="663" font-size="14" text-anchor="middle" fill="#111">kegiatan &amp; keuangan</text>
+<ellipse cx="820" cy="775" rx="112" ry="32" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="820" y="772" font-size="14" text-anchor="middle" fill="#111">Mengunduh laporan</text>
+<text x="820" y="788" font-size="14" text-anchor="middle" fill="#111">kegiatan &amp; keuangan</text>
+<line x1="380.0" y1="142.0" x2="380.0" y2="193.0" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="390" y="172" font-size="11.5" text-anchor="start" fill="#444">«extend»</text>
+<line x1="380.0" y1="453.0" x2="380.0" y2="402.0" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="390" y="432" font-size="11.5" text-anchor="start" fill="#444">«extend»</text>
+<line x1="492.0" y1="225.0" x2="585.2" y2="419.1" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="492.0" y1="370.0" x2="565.4" y2="424.3" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="492.0" y1="650.0" x2="583.4" y2="480.7" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="708.0" y1="110.0" x2="610.0" y2="418.5" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="708.0" y1="215.0" x2="614.3" y2="419.0" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="708.0" y1="320.0" x2="624.2" y2="420.9" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="708.0" y1="425.0" x2="653.5" y2="437.6" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="708.0" y1="650.0" x2="616.6" y2="480.7" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="708.0" y1="775.0" x2="610.5" y2="481.5" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<rect x="498" y="284" width="54" height="14" fill="#fff"/>
+<text x="525" y="295" font-size="11" text-anchor="middle" fill="#444">«include»</text>
+<rect x="496" y="384" width="54" height="14" fill="#fff"/>
+<text x="523" y="395" font-size="11" text-anchor="middle" fill="#444">«include»</text>
+<rect x="502" y="573" width="54" height="14" fill="#fff"/>
+<text x="529" y="584" font-size="11" text-anchor="middle" fill="#444">«include»</text>
+<rect x="659" y="169" width="54" height="14" fill="#fff"/>
+<text x="686" y="180" font-size="11" text-anchor="middle" fill="#444">«include»</text>
+<rect x="653" y="267" width="54" height="14" fill="#fff"/>
+<text x="680" y="278" font-size="11" text-anchor="middle" fill="#444">«include»</text>
+<rect x="647" y="351" width="54" height="14" fill="#fff"/>
+<text x="674" y="362" font-size="11" text-anchor="middle" fill="#444">«include»</text>
+<rect x="654" y="422" width="54" height="14" fill="#fff"/>
+<text x="681" y="433" font-size="11" text-anchor="middle" fill="#444">«include»</text>
+<rect x="644" y="573" width="54" height="14" fill="#fff"/>
+<text x="671" y="584" font-size="11" text-anchor="middle" fill="#444">«include»</text>
+<rect x="652" y="678" width="54" height="14" fill="#fff"/>
+<text x="679" y="689" font-size="11" text-anchor="middle" fill="#444">«include»</text>
+<g stroke="#222" stroke-width="1.6" fill="none"><circle cx="110" cy="254" r="12" fill="#fff"/><line x1="110" y1="266" x2="110" y2="300"/><line x1="90" y1="278" x2="130" y2="278"/><line x1="110" y1="300" x2="94" y2="326"/><line x1="110" y1="300" x2="126" y2="326"/></g>
+<text x="110" y="346" font-size="14" text-anchor="middle" fill="#111">Mahasiswa</text>
+<g stroke="#222" stroke-width="1.6" fill="none"><circle cx="110" cy="604" r="12" fill="#fff"/><line x1="110" y1="616" x2="110" y2="650"/><line x1="90" y1="628" x2="130" y2="628"/><line x1="110" y1="650" x2="94" y2="676"/><line x1="110" y1="650" x2="126" y2="676"/></g>
+<text x="110" y="696" font-size="14" text-anchor="middle" fill="#111">Anggota</text>
+<g stroke="#222" stroke-width="1.6" fill="none"><circle cx="1090" cy="334" r="12" fill="#fff"/><line x1="1090" y1="346" x2="1090" y2="380"/><line x1="1070" y1="358" x2="1110" y2="358"/><line x1="1090" y1="380" x2="1074" y2="406"/><line x1="1090" y1="380" x2="1106" y2="406"/></g>
+<text x="1090" y="426" font-size="14" text-anchor="middle" fill="#111">Pengurus</text>
+<text x="1090" y="442" font-size="14" text-anchor="middle" fill="#111">Organisasi</text>
+<g stroke="#222" stroke-width="1.6" fill="none"><circle cx="1090" cy="729" r="12" fill="#fff"/><line x1="1090" y1="741" x2="1090" y2="775"/><line x1="1070" y1="753" x2="1110" y2="753"/><line x1="1090" y1="775" x2="1074" y2="801"/><line x1="1090" y1="775" x2="1106" y2="801"/></g>
+<text x="1090" y="821" font-size="14" text-anchor="middle" fill="#111">Pihak Kampus</text>
+<line x1="132" y1="280" x2="268.0" y2="225.0" stroke="#222" stroke-width="1.3"/>
+<line x1="132" y1="280" x2="268.0" y2="370.0" stroke="#222" stroke-width="1.3"/>
+<line x1="132" y1="630" x2="268.0" y2="650.0" stroke="#222" stroke-width="1.3"/>
+<line x1="1068" y1="360" x2="932.0" y2="110.0" stroke="#222" stroke-width="1.3"/>
+<line x1="1068" y1="360" x2="932.0" y2="215.0" stroke="#222" stroke-width="1.3"/>
+<line x1="1068" y1="360" x2="932.0" y2="320.0" stroke="#222" stroke-width="1.3"/>
+<line x1="1068" y1="360" x2="932.0" y2="425.0" stroke="#222" stroke-width="1.3"/>
+<line x1="1068" y1="360" x2="932.0" y2="650.0" stroke="#222" stroke-width="1.3"/>
+<line x1="1068" y1="755" x2="932.0" y2="775.0" stroke="#222" stroke-width="1.3"/>
+<line x1="110" y1="590" x2="110" y2="362" stroke="#222" stroke-width="1.3" marker-end="url(#tri)"/>
+<text x="120" y="480" font-size="11.5" fill="#444">generalisasi</text>
+<text x="1180" y="870" font-size="11" text-anchor="end" fill="#777">Versi revisi 2026, disusun ulang dari DPPL SIKOM (Juni 2025)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiMDE4YzIwMC01NzY2LTQ3YTItYjYzYi02MGY2OTdiMjdkNGYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaO5G0+44ITCgxvdXr87RAJgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowNDUxMGM1OS1iNGU1LTQyMjYtYTk4My1jOTYyZmQyYzZjY2RscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoZt8h3ypHLhjwGgrxTryaFAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg/gT9P0lj8c3daHbY5RGQ1aZCNLE9Wg4/KjJO3eDAe/mkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKiXC1F6cB5osBO8nh+NQckAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILBnL888SbnsRGO8uNPY1WsIQe7OXE+KlQSNJVAZYMrgZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSOfZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmIwMThjMjAwLTU3NjYtNDdhMi1iNjNiLTYwZjY5N2IyN2Q0Zi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE0NjBiODU4LTY4NTYtNDAzMi05NmIwLTZjMDI3ODk2MzEyOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD+BP0/SWPxzd1odtjlEZDVpkI0sT1aDj8qMk7d4MB7+aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggg2MJyfeYtIEJExwRHSridnfc4gINJNSTb/IJkXtmTY+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggPiQTujyR13uWoXPvYcdt48khUbILENhKswf/Okj6+Vd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCiIPOzjly1ei3zSl3La5/KI3cVnmxD46ZjHRh/EEU6zgp7P21Sas2Ede4FUFAxHXjdOSuAsxA/uU3q1ycuncdk=</c2pa:manifest></metadata></svg>

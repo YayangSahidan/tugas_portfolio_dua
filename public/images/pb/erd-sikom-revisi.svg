@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1090" viewBox="0 0 1640 1090" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1640" height="1090" fill="#fff"/>
+<line x1="170" y1="170" x2="75" y2="95" stroke="#555" stroke-width="1"/>
+<line x1="170" y1="170" x2="265" y2="85" stroke="#555" stroke-width="1"/>
+<line x1="170" y1="170" x2="75" y2="250" stroke="#555" stroke-width="1"/>
+<line x1="170" y1="170" x2="270" y2="255" stroke="#555" stroke-width="1"/>
+<line x1="560" y1="170" x2="440" y2="80" stroke="#555" stroke-width="1"/>
+<line x1="560" y1="170" x2="570" y2="48" stroke="#555" stroke-width="1"/>
+<line x1="560" y1="170" x2="700" y2="80" stroke="#555" stroke-width="1"/>
+<line x1="560" y1="170" x2="440" y2="262" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="170" x2="850" y2="85" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="170" x2="945" y2="45" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="170" x2="1065" y2="45" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="170" x2="1140" y2="95" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="170" x2="1085" y2="268" stroke="#555" stroke-width="1"/>
+<line x1="1400" y1="170" x2="1400" y2="62" stroke="#555" stroke-width="1"/>
+<line x1="1400" y1="170" x2="1540" y2="115" stroke="#555" stroke-width="1"/>
+<line x1="1400" y1="170" x2="1540" y2="235" stroke="#555" stroke-width="1"/>
+<line x1="560" y1="520" x2="365" y2="455" stroke="#555" stroke-width="1"/>
+<line x1="560" y1="520" x2="345" y2="525" stroke="#555" stroke-width="1"/>
+<line x1="560" y1="520" x2="380" y2="598" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="520" x2="790" y2="450" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="520" x2="765" y2="522" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="520" x2="810" y2="594" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="520" x2="1185" y2="540" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="520" x2="1185" y2="612" stroke="#555" stroke-width="1"/>
+<line x1="1400" y1="520" x2="1545" y2="462" stroke="#555" stroke-width="1"/>
+<line x1="1400" y1="520" x2="1555" y2="530" stroke="#555" stroke-width="1"/>
+<line x1="1400" y1="520" x2="1545" y2="600" stroke="#555" stroke-width="1"/>
+<line x1="560" y1="880" x2="380" y2="820" stroke="#555" stroke-width="1"/>
+<line x1="560" y1="880" x2="365" y2="895" stroke="#555" stroke-width="1"/>
+<line x1="560" y1="880" x2="420" y2="972" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="880" x2="858" y2="968" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="880" x2="845" y2="1046" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="880" x2="948" y2="1046" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="880" x2="1043" y2="1050" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="880" x2="1140" y2="1025" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="880" x2="1205" y2="965" stroke="#555" stroke-width="1"/>
+<line x1="1400" y1="880" x2="1540" y2="830" stroke="#555" stroke-width="1"/>
+<line x1="1400" y1="880" x2="1540" y2="940" stroke="#555" stroke-width="1"/>
+<line x1="170" y1="170" x2="365" y2="170" stroke="#222" stroke-width="1.4"/>
+<line x1="560" y1="170" x2="365" y2="170" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="170" x2="770" y2="170" stroke="#222" stroke-width="1.4"/>
+<line x1="560" y1="170" x2="770" y2="170" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="170" x2="1190" y2="170" stroke="#222" stroke-width="1.4"/>
+<line x1="1400" y1="170" x2="1190" y2="170" stroke="#222" stroke-width="1.4"/>
+<line x1="1400" y1="170" x2="1400" y2="345" stroke="#222" stroke-width="1.4"/>
+<line x1="1400" y1="520" x2="1400" y2="345" stroke="#222" stroke-width="1.4"/>
+<line x1="560" y1="170" x2="560" y2="345" stroke="#222" stroke-width="1.4"/>
+<line x1="560" y1="520" x2="560" y2="345" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="170" x2="770" y2="345" stroke="#222" stroke-width="1.4"/>
+<line x1="560" y1="520" x2="770" y2="345" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="520" x2="980" y2="345" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="170" x2="980" y2="345" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="520" x2="1190" y2="345" stroke="#222" stroke-width="1.4"/>
+<line x1="1400" y1="170" x2="1190" y2="345" stroke="#222" stroke-width="1.4"/>
+<line x1="560" y1="880" x2="560" y2="700" stroke="#222" stroke-width="1.4"/>
+<line x1="560" y1="520" x2="560" y2="700" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="520" x2="770" y2="700" stroke="#222" stroke-width="1.4"/>
+<line x1="560" y1="880" x2="770" y2="700" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="880" x2="980" y2="700" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="520" x2="980" y2="700" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="700" x2="835" y2="762" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="700" x2="1125" y2="762" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="520" x2="1190" y2="700" stroke="#222" stroke-width="1.4"/>
+<line x1="1400" y1="880" x2="1190" y2="700" stroke="#222" stroke-width="1.4"/>
+<line x1="1400" y1="880" x2="1400" y2="700" stroke="#222" stroke-width="1.4"/>
+<line x1="1400" y1="520" x2="1400" y2="700" stroke="#222" stroke-width="1.4"/>
+<line x1="980" y1="880" x2="770" y2="880" stroke="#222" stroke-width="1.4"/>
+<line x1="560" y1="880" x2="770" y2="880" stroke="#222" stroke-width="1.4"/>
+<line x1="770" y1="880" x2="635" y2="978" stroke="#555" stroke-width="1"/>
+<line x1="770" y1="880" x2="700" y2="1042" stroke="#555" stroke-width="1"/>
+<line x1="980" y1="880" x2="1190" y2="880" stroke="#222" stroke-width="1.4"/>
+<line x1="1400" y1="880" x2="1190" y2="880" stroke="#222" stroke-width="1.4"/>
+<ellipse cx="75" cy="95" rx="47" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="75" y="99.5" font-size="12.5" text-anchor="middle" fill="#111">Username</text>
+<line x1="46" y1="102" x2="104" y2="102" stroke="#111" stroke-width="1"/>
+<ellipse cx="265" cy="85" rx="34" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="265" y="89.5" font-size="12.5" text-anchor="middle" fill="#111">NIDN</text>
+<ellipse cx="75" cy="250" rx="47" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="75" y="254.5" font-size="12.5" text-anchor="middle" fill="#111">Password</text>
+<ellipse cx="270" cy="255" rx="59" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="270" y="259.5" font-size="12.5" text-anchor="middle" fill="#111">NamaPembina</text>
+<ellipse cx="440" cy="80" rx="51" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="440" y="84.5" font-size="12.5" text-anchor="middle" fill="#111">IdLaporan</text>
+<line x1="407" y1="87" x2="473" y2="87" stroke="#111" stroke-width="1"/>
+<ellipse cx="570" cy="48" rx="63" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="570" y="52.5" font-size="12.5" text-anchor="middle" fill="#111">JenisLaporan</text>
+<ellipse cx="700" cy="80" rx="55" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="700" y="84.5" font-size="12.5" text-anchor="middle" fill="#111">IsiLaporan</text>
+<ellipse cx="440" cy="262" rx="67" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="440" y="266.5" font-size="12.5" text-anchor="middle" fill="#111">TanggalDibuat</text>
+<ellipse cx="850" cy="85" rx="55" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="850" y="89.5" font-size="12.5" text-anchor="middle" fill="#111">IdPengurus</text>
+<line x1="814" y1="92" x2="886" y2="92" stroke="#111" stroke-width="1"/>
+<ellipse cx="945" cy="45" rx="47" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="945" y="49.5" font-size="12.5" text-anchor="middle" fill="#111">Username</text>
+<ellipse cx="1065" cy="45" rx="47" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1065" y="49.5" font-size="12.5" text-anchor="middle" fill="#111">Password</text>
+<ellipse cx="1140" cy="95" rx="43" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1140" y="99.5" font-size="12.5" text-anchor="middle" fill="#111">Jabatan</text>
+<ellipse cx="1085" cy="268" rx="67" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1085" y="272.5" font-size="12.5" text-anchor="middle" fill="#111">TanggalDibuat</text>
+<ellipse cx="1400" cy="62" rx="63" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1400" y="66.5" font-size="12.5" text-anchor="middle" fill="#111">IdPengumuman</text>
+<line x1="1356" y1="69" x2="1444" y2="69" stroke="#111" stroke-width="1"/>
+<ellipse cx="1540" cy="115" rx="67" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1540" y="119.5" font-size="12.5" text-anchor="middle" fill="#111">IsiPengumuman</text>
+<ellipse cx="1540" cy="235" rx="67" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1540" y="239.5" font-size="12.5" text-anchor="middle" fill="#111">TanggalDibuat</text>
+<ellipse cx="365" cy="455" rx="59" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="365" y="459.5" font-size="12.5" text-anchor="middle" fill="#111">IdTransaksi</text>
+<line x1="325" y1="462" x2="405" y2="462" stroke="#111" stroke-width="1"/>
+<ellipse cx="345" cy="525" rx="43" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="345" y="529.5" font-size="12.5" text-anchor="middle" fill="#111">Nominal</text>
+<ellipse cx="380" cy="598" rx="67" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="380" y="602.5" font-size="12.5" text-anchor="middle" fill="#111">TanggalDibuat</text>
+<ellipse cx="790" cy="450" rx="63" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="790" y="454.5" font-size="12.5" text-anchor="middle" fill="#111">IdOrganisasi</text>
+<line x1="746" y1="457" x2="834" y2="457" stroke="#111" stroke-width="1"/>
+<ellipse cx="765" cy="522" rx="71" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="765" y="526.5" font-size="12.5" text-anchor="middle" fill="#111">NamaOrganisasi</text>
+<ellipse cx="810" cy="594" rx="34" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="810" y="598.5" font-size="12.5" text-anchor="middle" fill="#111">Khas</text>
+<ellipse cx="1185" cy="540" rx="90" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1185" y="544.5" font-size="12.5" text-anchor="middle" fill="#111">DeskripsiOrganisasi</text>
+<ellipse cx="1185" cy="612" rx="67" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1185" y="616.5" font-size="12.5" text-anchor="middle" fill="#111">NomorRekening</text>
+<ellipse cx="1545" cy="462" rx="63" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1545" y="466.5" font-size="12.5" text-anchor="middle" fill="#111">IdNotifikasi</text>
+<line x1="1501" y1="469" x2="1589" y2="469" stroke="#111" stroke-width="1"/>
+<ellipse cx="1555" cy="530" rx="67" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1555" y="534.5" font-size="12.5" text-anchor="middle" fill="#111">TanggalDibuat</text>
+<ellipse cx="1545" cy="600" rx="74" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1545" y="604.5" font-size="12.5" text-anchor="middle" fill="#111">TanggalBerakhir</text>
+<ellipse cx="380" cy="820" rx="55" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="380" y="824.5" font-size="12.5" text-anchor="middle" fill="#111">IdKegiatan</text>
+<line x1="344" y1="827" x2="416" y2="827" stroke="#111" stroke-width="1"/>
+<ellipse cx="365" cy="895" rx="63" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="365" y="899.5" font-size="12.5" text-anchor="middle" fill="#111">NamaKegiatan</text>
+<ellipse cx="420" cy="972" rx="67" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="420" y="976.5" font-size="12.5" text-anchor="middle" fill="#111">TanggalDibuat</text>
+<ellipse cx="858" cy="968" rx="34" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="858" y="972.5" font-size="12.5" text-anchor="middle" fill="#111">NIM</text>
+<line x1="847" y1="975" x2="869" y2="975" stroke="#111" stroke-width="1"/>
+<ellipse cx="845" cy="1046" rx="47" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="845" y="1050.5" font-size="12.5" text-anchor="middle" fill="#111">Password</text>
+<ellipse cx="948" cy="1046" rx="34" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="948" y="1050.5" font-size="12.5" text-anchor="middle" fill="#111">Nama</text>
+<ellipse cx="1043" cy="1050" rx="47" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1043" y="1054.5" font-size="12.5" text-anchor="middle" fill="#111">Username</text>
+<ellipse cx="1140" cy="1025" rx="63" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1140" y="1029.5" font-size="12.5" text-anchor="middle" fill="#111">ProgramStudi</text>
+<ellipse cx="1205" cy="965" rx="47" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1205" y="969.5" font-size="12.5" text-anchor="middle" fill="#111">Angkatan</text>
+<ellipse cx="1540" cy="830" rx="51" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1540" y="834.5" font-size="12.5" text-anchor="middle" fill="#111">IdAnggota</text>
+<line x1="1507" y1="837" x2="1573" y2="837" stroke="#111" stroke-width="1"/>
+<ellipse cx="1540" cy="940" rx="43" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1540" y="944.5" font-size="12.5" text-anchor="middle" fill="#111">Jabatan</text>
+<text x="265" y="186" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">M</text>
+<text x="465" y="162" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="301.4,170 365,140 428.6,170 365,200" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="365" y="174" font-size="12.5" text-anchor="middle" fill="#111">Menerima</text>
+<text x="885" y="162" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="655" y="186" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="706.4,170 770,140 833.6,170 770,200" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="770" y="174" font-size="12.5" text-anchor="middle" fill="#111">Menyusun</text>
+<text x="1075" y="186" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="1305" y="162" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="1130.6,170 1190,140 1249.4,170 1190,200" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1190" y="174" font-size="12.5" text-anchor="middle" fill="#111">Membuat</text>
+<text x="1388" y="218" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="1412" y="480" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<polygon points="1332.2,345 1400,315 1467.8,345 1400,375" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1400" y="350" font-size="12.5" text-anchor="middle" fill="#111">Dijadikan</text>
+<text x="548" y="218" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="572" y="480" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="504.8,345 560,315 615.2,345 560,375" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="560" y="350" font-size="12.5" text-anchor="middle" fill="#111">Memuat</text>
+<text x="928" y="202" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="612" y="496" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="706.4,345 770,315 833.6,345 770,375" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="770" y="350" font-size="12.5" text-anchor="middle" fill="#111">Mencatat</text>
+<text x="992" y="480" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="968" y="218" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="916.4,345 980,315 1043.6,345 980,375" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="980" y="350" font-size="12.5" text-anchor="middle" fill="#111">Mengurus</text>
+<text x="1032" y="496" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="1348" y="202" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="1113.8,345 1190,315 1266.2,345 1190,375" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1190" y="350" font-size="12.5" text-anchor="middle" fill="#111">Menerbitkan</text>
+<text x="572" y="840" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="548" y="568" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="500.6,700 560,670 619.4,700 560,730" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="560" y="704" font-size="12.5" text-anchor="middle" fill="#111">Terkait</text>
+<text x="929" y="552" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="611" y="856" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="698.0,700 770,670 842.0,700 770,730" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="770" y="704" font-size="12.5" text-anchor="middle" fill="#111">Mengadakan</text>
+<text x="992" y="840" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">M</text>
+<text x="968" y="568" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<ellipse cx="835" cy="762" rx="86" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="835" y="766.5" font-size="12.5" text-anchor="middle" fill="#111">TanggalPendaftaran</text>
+<ellipse cx="1125" cy="762" rx="82" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="1125" y="766.5" font-size="12.5" text-anchor="middle" fill="#111">StatusPendaftaran</text>
+<polygon points="908.0,700 980,662 1052.0,700 980,738" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="980" y="697" font-size="12.5" text-anchor="middle" fill="#111">Mendaftar</text>
+<text x="980" y="712" font-size="12.5" text-anchor="middle" fill="#111">Organisasi</text>
+<text x="1015" y="570" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="1365" y="838" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="1126.4,700 1190,670 1253.6,700 1190,730" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1190" y="704" font-size="12.5" text-anchor="middle" fill="#111">Memiliki</text>
+<text x="1412" y="840" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">M</text>
+<text x="1388" y="568" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="1336.4,700 1400,670 1463.6,700 1400,730" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1400" y="704" font-size="12.5" text-anchor="middle" fill="#111">Menerima</text>
+<text x="885" y="872" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">M</text>
+<text x="655" y="896" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<ellipse cx="635" cy="978" rx="86" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="635" y="982.5" font-size="12.5" text-anchor="middle" fill="#111">TanggalPendaftaran</text>
+<ellipse cx="700" cy="1042" rx="82" ry="17" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="700" y="1046.5" font-size="12.5" text-anchor="middle" fill="#111">StatusPendaftaran</text>
+<polygon points="702.2,880 770,842 837.8,880 770,918" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="770" y="877" font-size="12.5" text-anchor="middle" fill="#111">Mendaftar</text>
+<text x="770" y="892" font-size="12.5" text-anchor="middle" fill="#111">Kegiatan</text>
+<text x="1075" y="896" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">1</text>
+<text x="1305" y="872" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">N</text>
+<polygon points="1118.0,880 1190,850 1262.0,880 1190,910" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="1190" y="884" font-size="12.5" text-anchor="middle" fill="#111">Ber-Status</text>
+<rect x="95.0" y="146.0" width="150" height="48" fill="#fff" stroke="#111" stroke-width="1.8"/>
+<text x="170" y="175" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Pihak Kampus</text>
+<rect x="485.0" y="146.0" width="150" height="48" fill="#fff" stroke="#111" stroke-width="1.8"/>
+<text x="560" y="175" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Laporan</text>
+<rect x="905.0" y="146.0" width="150" height="48" fill="#fff" stroke="#111" stroke-width="1.8"/>
+<text x="980" y="167" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Pengurus</text>
+<text x="980" y="183" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Organisasi</text>
+<rect x="1325.0" y="146.0" width="150" height="48" fill="#fff" stroke="#111" stroke-width="1.8"/>
+<text x="1400" y="175" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Pengumuman</text>
+<rect x="485.0" y="496.0" width="150" height="48" fill="#fff" stroke="#111" stroke-width="1.8"/>
+<text x="560" y="525" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Transaksi</text>
+<rect x="905.0" y="496.0" width="150" height="48" fill="#fff" stroke="#111" stroke-width="1.8"/>
+<text x="980" y="525" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Organisasi</text>
+<rect x="1325.0" y="496.0" width="150" height="48" fill="#fff" stroke="#111" stroke-width="1.8"/>
+<text x="1400" y="525" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Notifikasi</text>
+<rect x="485.0" y="856.0" width="150" height="48" fill="#fff" stroke="#111" stroke-width="1.8"/>
+<text x="560" y="885" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Kegiatan</text>
+<rect x="905.0" y="856.0" width="150" height="48" fill="#fff" stroke="#111" stroke-width="1.8"/>
+<text x="980" y="885" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Mahasiswa</text>
+<rect x="1325.0" y="856.0" width="150" height="48" fill="#fff" stroke="#111" stroke-width="1.8"/>
+<text x="1400" y="885" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#111">Anggota</text>
+<text x="20" y="1076" font-size="12" fill="#666">Atribut bergaris bawah = primary key. Foreign key tidak digambar sebagai atribut; hubungannya ditunjukkan oleh relasi.</text>
+<text x="1620" y="1076" font-size="12" text-anchor="end" fill="#777">ERD SIKOM notasi Chen, versi revisi 2026 (diselaraskan dengan deskripsi entitas DPPL dan skema SQL tim)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplMGZiNDE5Yi05ZDdlLTQyYjktOTQ2MS05NGFiNzUxZjNhOTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOTZ6G+5QUgankfowz/IsagAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozODRkNjE1MC0wY2I1LTQ4MWQtYjNhZC0wZjc4ZWFhZjMwZTRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+llSKmy1FsFA6v+P+HQzwwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggYOvkCTsfJmmwB231OTSt40UuVf18jTnS153yc67Zb/mkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKX3UNJELGLorfx0FUswRPIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDAwa9z1bHzu9kwU0pjhGvrEL30jF/sVTMu7d8MDV38lZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVkUZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmUwZmI0MTliLTlkN2UtNDJiOS05NDYxLTk0YWI3NTFmM2E5OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjc0ZjA0ZDViLWJhNDItNDhmYS05MDAzLTU3N2E2N2EzYjAzNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBg6+QJOx8mabAHbfU5NK3jRS5V/XyNOdLXnfJzrtlv+aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0T3nQ76/IqR7q0M/1RqN++7IPKEqFmyjfMcF9+pCbNiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggokTSeNr+GJTZBiBA1v+NSTvLsU2l6Pj2VGvztZ8HuAp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNHeUDUqBb5mAg5xbPX5rgQG/+niu3qJWFoeQbDb72fFpPzQaMUyosjoVsZ5vTS0oCtwvmzJykUZt+Byfqzh4d4=</c2pa:manifest></metadata></svg>
