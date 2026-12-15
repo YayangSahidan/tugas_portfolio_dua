@@ -44,6 +44,36 @@ body {
   }
 }
 
+/*
+ * Badge Beranda muncul perlahan dengan CSS murni: tidak menunggu JavaScript (lebih cepat di HP).
+ * Selama transisi halaman (html[data-page-transition]) animasi ditahan di awal, lalu jalan
+ * setelah halaman terlihat. Salinan halaman di pecahan transisi ([inert]) langsung utuh.
+ */
+@keyframes hero-badge-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.hero-badge {
+  animation: hero-badge-in 700ms ease-out 150ms both;
+}
+html[data-page-transition="running"] .hero-badge {
+  animation-play-state: paused;
+}
+[inert] .hero-badge {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-badge {
+    animation: none;
+  }
+}
+
 /* Kursor ketik Beranda: berkedip saat jeda */
 @keyframes caret-blink {
   0%,

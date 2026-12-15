@@ -59,6 +59,55 @@ function loadImage(src: string) {
   });
 }
 
+/**
+ * Foto untuk tekstur pecahan: pakai <img> next/image yang sudah ada di halaman,
+ * jadi file yang sama (ukuran sudah dioptimasi) tidak diunduh dua kali.
+ */
+function photoFromPage(host: HTMLElement, src: string) {
+  const el = host.querySelector<HTMLImageElement>("img");
+  if (!el) return loadImage(src);
+  return new Promise<HTMLImageElement>((resolve, reject) => {
+    if (el.complete) {
+      if (el.naturalWidth > 0) resolve(el);
+      else reject(new Error("foto gagal dimuat"));
+      return;
+    }
+    el.addEventListener("load", () => resolve(el), { once: true });
+    el.addEventListener("error", reject, { once: true });
+  });
+}
+
+/** Janji yang selesai saat elemen masuk layar (atau mendekati layar lewat rootMargin). */
+function whenInView(el: Element, options: IntersectionObserverInit) {
+  let io: IntersectionObserver | undefined;
+  const promise = new Promise<void>((resolve) => {
+    io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        io?.disconnect();
+        resolve();
+      }
+    }, options);
+    io.observe(el);
+  });
+  return { promise, stop: () => io?.disconnect() };
+}
+
+/** Janji yang selesai saat pengunjung mulai berinteraksi (gulir, sentuh, klik, tombol). */
+function whenUserActs() {
+  const events = ["scroll", "wheel", "touchstart", "pointerdown", "keydown"] as const;
+  let done: () => void = () => {};
+  const promise = new Promise<void>((resolve) => {
+    done = () => {
+      events.forEach((e) => window.removeEventListener(e, done));
+      resolve();
+    };
+    events.forEach((e) => window.addEventListener(e, done, { passive: true }));
+  });
+  return { promise, stop: () => events.forEach((e) => window.removeEventListener(e, done)) };
+}
+
+const sleep = (ms: number) => new Promise<null>((resolve) => window.setTimeout(() => resolve(null), ms));
+
 /** Foto (object-cover, 50% 20%) di atas latar putih + garis koral, dipotong bentuk kelopak. */
 function drawPetalTexture(img: HTMLImageElement) {
   const c = document.createElement("canvas");
@@ -140,7 +189,20 @@ const fragmentShader = /* glsl */ `
   }
 `;
 
-export function ShatterPhoto({ src, alt, clipId, className = "w-[240px]" }: { src: string; alt: string; clipId: string; className?: string }) {
+export function ShatterPhoto({
+  src,
+  alt,
+  clipId,
+  className = "w-[240px]",
+  sizes = "240px",
+}: {
+  src: string;
+  alt: string;
+  clipId: string;
+  className?: string;
+  /** Lebar tampil foto (atribut sizes next/image), harus cocok dengan className. */
+  sizes?: string;
+}) {
   const [phase, setPhase] = useState<Phase>("loading");
   const [canvasGone, setCanvasGone] = useState(false);
   const hostRef = useRef<HTMLDivElement>(null);
@@ -160,20 +222,13 @@ export function ShatterPhoto({ src, alt, clipId, className = "w-[240px]" }: { sr
 
     let disposed = false;
     let raf = 0;
-    // Animasi baru dimulai saat foto terlihat di layar (di HP foto ada di bawah, perlu digulir dulu)
-    let io: IntersectionObserver | undefined;
-    const visible = new Promise<void>((resolve) => {
-      io = new IntersectionObserver(
-        (entries) => {
-          if (entries.some((e) => e.isIntersecting)) {
-            io?.disconnect();
-            resolve();
-          }
-        },
-        { threshold: 0.35 },
-      );
-      io.observe(host);
-    });
+    // Animasi baru dimulai saat foto terlihat di layar
+    const visible = whenInView(host, { threshold: 0.35 });
+    // three.js (sekitar 130 KB) baru diunduh saat foto terlihat, atau begitu pengunjung mulai
+    // menggulir/menyentuh layar. Di HP foto ada di bawah: pengunjung yang tidak menggulir tidak
+    // ikut mengunduhnya, dan yang menggulir sudah mulai mengunduh sebelum foto sampai di layar.
+    const acts = whenUserActs();
+    const near = { promise: Promise.race([visible.promise, acts.promise]), stop: acts.stop };
     let cleanupGL: (() => void) | undefined;
     const fallback = () => {
       if (disposed) return;
@@ -185,11 +240,22 @@ export function ShatterPhoto({ src, alt, clipId, className = "w-[240px]" }: { sr
 
     (async () => {
       try {
-        const [THREE, img] = await Promise.all([import("@/lib/shatter-three"), loadImage(src)]);
+        await near.promise;
         if (disposed) return;
+        const assets = Promise.all([import("@/lib/shatter-three"), photoFromPage(host, src)]);
+        assets.catch(() => {}); // kegagalan ditangani di bawah
         await waitForReveal();
-        await visible;
+        await visible.promise;
         if (disposed) return;
+        // Internet lambat: kalau three.js/foto belum siap 2,5 detik setelah foto terlihat,
+        // tampilkan foto langsung daripada membiarkan tempatnya kosong
+        const ready = await Promise.race([assets, sleep(2500)]);
+        if (disposed) return;
+        if (!ready) {
+          fallback();
+          return;
+        }
+        const [THREE, img] = ready;
         safety = window.setTimeout(fallback, 8000);
 
         const { canvas: texCanvas, ctx: texCtx } = drawPetalTexture(img);
@@ -369,7 +435,8 @@ export function ShatterPhoto({ src, alt, clipId, className = "w-[240px]" }: { sr
 
     return () => {
       disposed = true;
-      io?.disconnect();
+      near.stop();
+      visible.stop();
       cancelAnimationFrame(raf);
       window.clearTimeout(safety);
       cleanupGL?.();
@@ -382,7 +449,7 @@ export function ShatterPhoto({ src, alt, clipId, className = "w-[240px]" }: { sr
     <div ref={hostRef} className={`relative aspect-[3/4] ${className}`} data-shatter={canvasGone ? "selesai" : phase}>
       {/* Foto asli selalu ada di DOM (alt untuk pembaca layar); tampil setelah pecahan menyatu */}
       <div className={`shatter-final absolute inset-0 transition-opacity duration-500 ease-out ${done ? "opacity-100" : "opacity-0"}`}>
-        <PetalPhoto src={src} alt={alt} clipId={clipId} className="h-full w-full" priority />
+        <PetalPhoto src={src} alt={alt} clipId={clipId} className="h-full w-full" sizes={sizes} eager />
       </div>
       <noscript>
         <style>{`.shatter-final{opacity:1!important}`}</style>

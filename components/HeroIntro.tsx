@@ -9,6 +9,8 @@ import { waitForReveal } from "@/lib/page-reveal";
  * 2. Setelah nama selesai, peran diketik, dihapus, lalu diketik lagi tanpa henti.
  * 3. Tagline muncul perlahan (fade) bersamaan dengan ketikan peran pertama.
  * 4. Badge muncul paling awal; kontak lalu tombol muncul bergantian setelah tagline.
+ *    Badge memakai animasi CSS murni (kelas hero-badge di globals.css), jadi langsung tampil
+ *    tanpa menunggu JavaScript selesai dimuat. Saat transisi halaman berjalan, animasinya ditahan.
  *
  * Teks utuh selalu ada untuk pembaca layar dan mesin pencari (sr-only).
  * Huruf yang belum diketik tetap memakan tempat (invisible), jadi tata letak tidak bergeser.
@@ -71,7 +73,6 @@ export function HeroIntro({
   const [roleCount, setRoleCount] = useState(0);
   const [roleHolding, setRoleHolding] = useState(false);
   const [taglineShown, setTaglineShown] = useState(false);
-  const [badgeShown, setBadgeShown] = useState(false);
 
   const nameLength = firstName.length + lastName.length;
 
@@ -82,7 +83,6 @@ export function HeroIntro({
       setNameCount(nameLength);
       setRoleCount(role.length);
       setTaglineShown(true);
-      setBadgeShown(true);
       setPhase("static");
       return;
     }
@@ -94,7 +94,6 @@ export function HeroIntro({
     setNameCount(0);
     setRoleCount(0);
     setTaglineShown(false);
-    setBadgeShown(false);
 
     let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | undefined;
@@ -115,10 +114,8 @@ export function HeroIntro({
       // Datang dari halaman lain: tunggu sampai pecahan halaman lama habis dan Beranda terlihat
       await waitForReveal();
       if (cancelled) return;
-      await wait(150);
-      if (cancelled) return;
-      setBadgeShown(true);
-      await wait(SPEED.startDelay);
+      // Jeda awal yang sama seperti sebelumnya: badge (CSS) muncul dulu, lalu ketikan dimulai
+      await wait(150 + SPEED.startDelay);
       if (cancelled) return;
 
       setPhase("hello");
@@ -162,7 +159,7 @@ export function HeroIntro({
 
   return (
     <>
-      {badge && <div className={`self-start ${reveal(badgeShown, "duration-700")}`}>{badge}</div>}
+      {badge && <div className="hero-badge self-start">{badge}</div>}
 
       <div className="flex flex-col gap-3">
         <p className="text-[17px] text-muted">

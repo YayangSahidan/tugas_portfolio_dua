@@ -18,12 +18,26 @@ const courierPrime = Courier_Prime({
   weight: ["400", "700"],
 });
 
+const SITE_DESCRIPTION = "Portofolio digital Yayang Sahidan, mahasiswa Sistem Informasi ITB STIKOM Bali: karya Project Based dan studi kasus Case Based dengan identitas Batik Patrakomala.";
+
 export const metadata: Metadata = {
+  // Alamat situs: dipakai untuk URL lengkap gambar pratinjau (app/opengraph-image.jpg)
+  metadataBase: new URL("https://sahidan-yayang-portfolio.vercel.app"),
   title: {
     default: "Yayang Sahidan | Portofolio Digital 2026",
     template: "%s | Yayang Sahidan",
   },
-  description: "Portofolio digital Yayang Sahidan, mahasiswa Sistem Informasi ITB STIKOM Bali: karya Project Based dan studi kasus Case Based dengan identitas Batik Patrakomala.",
+  description: SITE_DESCRIPTION,
+  // Kartu pratinjau saat link dibagikan (WhatsApp, LinkedIn, X).
+  // Judul kartu mengikuti <title> tiap halaman; gambarnya dari app/opengraph-image.jpg.
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    siteName: "Portofolio Yayang Sahidan",
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -36,7 +50,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteHeader />
 
         {/* Pilar 1: motif Patrakomala sebagai garis pemisah bagian */}
-        <PatrakomalaBorderStrip count={40} className="py-2 text-rust/60" itemClassName="h-6 w-8 shrink-0" />
+        <PatrakomalaBorderStrip count={40} className="text-rust/60" />
 
         <main id="isi" className="relative flex-1 overflow-hidden">
           {/* Pilar 1: watermark sudut beropasitas rendah (4–7%) */}

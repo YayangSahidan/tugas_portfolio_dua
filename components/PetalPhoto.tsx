@@ -5,7 +5,23 @@ import { PETAL_FRAME_PATH } from "@/components/PatrakomalaIcons";
  * Foto berbingkai kelopak Patrakomala (Pilar 1: siluet budaya sebagai bingkai foto).
  * Bentuk yang sama dipakai ikon Profil di header.
  */
-export function PetalPhoto({ src, alt, clipId, className = "w-[240px]", priority = false }: { src: string; alt: string; clipId: string; className?: string; priority?: boolean }) {
+export function PetalPhoto({
+  src,
+  alt,
+  clipId,
+  className = "w-[240px]",
+  sizes = "240px",
+  eager = false,
+}: {
+  src: string;
+  alt: string;
+  clipId: string;
+  className?: string;
+  /** Lebar tampil foto yang sebenarnya, supaya browser memilih ukuran file yang pas. */
+  sizes?: string;
+  /** Muat langsung (tanpa lazy-load). Pengganti prop `priority` yang deprecated di Next.js 16. */
+  eager?: boolean;
+}) {
   return (
     <div className={`relative aspect-[3/4] ${className}`}>
       <svg width="0" height="0" className="absolute" aria-hidden="true" focusable="false">
@@ -22,7 +38,7 @@ export function PetalPhoto({ src, alt, clipId, className = "w-[240px]", priority
       </svg>
 
       <div className="absolute inset-0 bg-white" style={{ clipPath: `url(#${clipId})` }}>
-        <Image src={src} alt={alt} fill sizes="(max-width: 768px) 70vw, 320px" className="object-cover object-[50%_20%]" priority={priority} />
+        <Image src={src} alt={alt} fill sizes={sizes} className="object-cover object-[50%_20%]" loading={eager ? "eager" : "lazy"} />
       </div>
 
       <svg viewBox="0 0 1 1" preserveAspectRatio="none" className="pointer-events-none absolute inset-0 h-full w-full text-coral" aria-hidden="true">

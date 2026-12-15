@@ -45,7 +45,7 @@ export default function BerandaPage() {
 
       <section className="relative flex flex-col items-center gap-5 lg:col-span-5" aria-label="Foto profil">
         <PatrakomalaSvg className="pointer-events-none absolute -top-6 left-1/2 w-[420px] max-w-full -translate-x-1/2 text-rust opacity-40" strokeWidth={9} />
-        <ShatterPhoto src={PROFILE.profileImage} alt="Foto Yayang Sahidan dalam bingkai kelopak Patrakomala" clipId="petal-cover" className="w-[240px] md:w-[290px]" />
+        <ShatterPhoto src={PROFILE.profileImage} alt="Foto Yayang Sahidan dalam bingkai kelopak Patrakomala" clipId="petal-cover" className="w-[240px] md:w-[290px]" sizes="(max-width: 767px) 240px, 290px" />
         <div className="relative flex flex-col items-center gap-1.5 text-center font-label text-[13px] text-muted">
           <p>
             <span className="text-coral">&gt;</span> {PROFILE.batikNote}
