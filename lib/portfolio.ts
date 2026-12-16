@@ -220,6 +220,6 @@ export const CASE_CB: CaseStudy = {
   ],
   repo: {
     label: "Buka dokumen Tugas APS",
-    href: "https://docs.google.com/document/d/1NBoGIK2r9CRp41Hh5z1VOx_wDSeO2aEl/edit?usp=sharing&ouid=108257642262045535522&rtpof=true&sd=true",
+    href: "https://docs.google.com/document/d/1NBoGIK2r9CRp41Hh5z1VOx_wDSeO2aEl/edit?usp=share_link&ouid=108257642262045535522&rtpof=true&sd=true",
   },
 };
