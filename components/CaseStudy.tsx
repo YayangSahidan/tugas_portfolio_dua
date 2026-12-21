@@ -4,11 +4,12 @@ import type { CaseArtifact, CaseStudy } from "@/lib/portfolio";
 import { FlowerBullet } from "@/components/FlowerBullet";
 
 /** Zona header proyek (15%): badge, judul berorientasi solusi, mata kuliah, tahun, peran, tech stack. */
-export function CaseHeader({ study }: { study: CaseStudy }) {
+export function CaseHeader({ study, level = 1 }: { study: CaseStudy; level?: 1 | 2 }) {
+  const Heading = level === 1 ? "h1" : "h2";
   return (
     <section className="flex flex-col gap-3.5">
       <span className="self-start bg-coral px-3 py-1 font-label text-sm font-bold text-ink">{study.badge}</span>
-      <h1 className="text-3xl font-bold leading-tight md:text-[40px]">{study.title}</h1>
+      <Heading className="text-3xl font-bold leading-tight md:text-[40px]">{study.title}</Heading>
       <p className="font-label text-[15px] text-muted">
         {study.course} · {study.year} · {study.role}
       </p>
@@ -84,7 +85,36 @@ export function ResultCards({ results, stacked = false }: { results: CaseStudy["
 export function ArtifactFigure({ artifact, aspect = "aspect-[16/8]" }: { artifact: CaseArtifact; aspect?: string }) {
   return (
     <figure className="flex flex-col gap-2.5">
-      {artifact.src ? (
+      {artifact.table ? (
+        <div className="overflow-x-auto rounded-xl border border-line bg-card">
+          <table className="w-full min-w-[560px] border-collapse text-left text-[13px] leading-snug">
+            <thead>
+              <tr className="border-b border-line">
+                {artifact.table.columns.map((col) => (
+                  <th key={col} scope="col" className="px-3 py-2.5 font-label font-bold text-coral">
+                    {col}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {artifact.table.rows.map((row, i) => (
+                <tr key={i} className="border-b border-line/60 last:border-0 odd:bg-ink/40">
+                  {row.map((cell, j) => {
+                    const last = j === row.length - 1;
+                    const tone = last ? (cell === "Normal" ? "font-bold text-sage" : "font-bold text-coral") : j === 0 ? "text-muted" : "";
+                    return (
+                      <td key={j} className={`px-3 py-2 align-top ${tone}`}>
+                        {cell}
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : artifact.src ? (
         <a href={artifact.src} target="_blank" rel="noopener noreferrer" className="block rounded-xl bg-white p-2 transition-shadow hover:shadow-[0_0_0_2px_#f4664b] focus-visible:outline-2 focus-visible:outline-coral" aria-label={`Buka ${artifact.figure} ukuran penuh`}>
           <Image src={artifact.src} alt={`${artifact.figure}: ${artifact.caption}`} width={artifact.width ?? 1600} height={artifact.height ?? 900} sizes="(max-width: 1024px) 92vw, 640px" className="h-auto w-full rounded-md" />
         </a>
@@ -120,4 +150,10 @@ export function RepoButton({ repo }: { repo: CaseStudy["repo"] }) {
       </svg>
     </a>
   );
+}
+
+/** Catatan keterbatasan karya (mis. belum diimplementasikan). */
+export function CaseNote({ note }: { note?: string }) {
+  if (!note) return null;
+  return <p className="font-label text-[13px] leading-relaxed text-muted">{note}</p>;
 }

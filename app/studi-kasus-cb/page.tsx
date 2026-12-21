@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
-import { CASE_CB } from "@/lib/portfolio";
+import { Fragment } from "react";
+import { CASES_CB, type CaseStudy } from "@/lib/portfolio";
 import { PatrakomalaDivider } from "@/components/PatrakomalaDivider";
-import { ActionList, ArtifactFigure, CaseHeader, RepoButton, ResultCards, StarMarker } from "@/components/CaseStudy";
+import { ActionList, ArtifactFigure, CaseHeader, CaseNote, RepoButton, ResultCards, StarMarker } from "@/components/CaseStudy";
 
 export const metadata: Metadata = { title: "Studi Kasus Case Based" };
 
 /**
- * 04 · Studi kasus Case Based. Visual pacing (P13): alur horizontal.
+ * Satu studi kasus CB. Visual pacing (P13): alur horizontal.
  * Narasi STAR berjalan kiri ke kanan, lalu dua artefak berdampingan (wireframe CB template).
  */
-export default function StudiKasusCbPage() {
-  const study = CASE_CB;
+function CbCase({ study, level }: { study: CaseStudy; level: 1 | 2 }) {
   const steps = [
     { letter: "S", title: "Situation", body: <p>{study.situation}</p> },
     { letter: "T", title: "Task", body: <p>{study.task}</p> },
@@ -19,8 +19,8 @@ export default function StudiKasusCbPage() {
   ];
 
   return (
-    <div className="flex flex-col gap-14 md:gap-10">
-      <CaseHeader study={study} />
+    <article id={study.id} className="flex scroll-mt-28 flex-col gap-14 md:gap-10">
+      <CaseHeader study={study} level={level} />
       <PatrakomalaDivider />
 
       <ol aria-label="Narasi STAR" className="grid gap-8 md:grid-cols-2 md:gap-4 xl:grid-cols-4">
@@ -46,7 +46,24 @@ export default function StudiKasusCbPage() {
         <ArtifactFigure artifact={study.artifacts[1]} aspect="aspect-[4/3]" />
       </section>
 
-      <RepoButton repo={study.repo} />
+      <div className="flex flex-col gap-3">
+        <RepoButton repo={study.repo} />
+        <CaseNote note={study.note} />
+      </div>
+    </article>
+  );
+}
+
+/** 04 · Studi Kasus Case Based: dua studi kasus CB berurutan. */
+export default function StudiKasusCbPage() {
+  return (
+    <div className="flex flex-col gap-16">
+      {CASES_CB.map((study, i) => (
+        <Fragment key={study.id}>
+          {i > 0 && <hr className="border-line" />}
+          <CbCase study={study} level={i === 0 ? 1 : 2} />
+        </Fragment>
+      ))}
     </div>
   );
 }

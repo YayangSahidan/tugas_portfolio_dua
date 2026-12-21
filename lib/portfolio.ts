@@ -107,9 +107,13 @@ export interface CaseArtifact {
   figure: string;
   placeholder: string;
   caption: string;
+  /** Artefak berupa tabel HTML (bukan gambar), mis. rancangan skenario uji. */
+  table?: { columns: string[]; rows: string[][] };
 }
 
 export interface CaseStudy {
+  /** Anchor halaman, mis. "pb-1". */
+  id: string;
   kind: "PB" | "CB";
   badge: string;
   title: string;
@@ -128,11 +132,14 @@ export interface CaseStudy {
   results: { value: string; label: string }[];
   artifacts: [CaseArtifact, CaseArtifact];
   repo: { label: string; href?: string };
+  /** Catatan kejujuran (keterbatasan), tampil di bawah tombol tautan. */
+  note?: string;
 }
 
 export const CASE_PB: CaseStudy = {
+  id: "pb-1",
   kind: "PB",
-  badge: "PROJECT BASED",
+  badge: "PROJECT BASED · 01",
   title: "SIKOM: Sistem Informasi Manajemen Kegiatan dan Organisasi Mahasiswa",
   course: "Rekayasa Perangkat Lunak",
   year: "2025",
@@ -178,8 +185,9 @@ export const CASE_PB: CaseStudy = {
 };
 
 export const CASE_CB: CaseStudy = {
+  id: "cb-1",
   kind: "CB",
-  badge: "CASE BASED",
+  badge: "CASE BASED · 01",
   title: "SILFA: Sistem Informasi Pelaporan Kerusakan Fasilitas Kampus",
   course: "Analisis dan Perancangan Sistem",
   year: "2025",
@@ -223,3 +231,104 @@ export const CASE_CB: CaseStudy = {
     href: "https://docs.google.com/document/d/1NBoGIK2r9CRp41Hh5z1VOx_wDSeO2aEl/edit?usp=share_link&ouid=108257642262045535522&rtpof=true&sd=true",
   },
 };
+
+/** PB-2: dua dokumen tugas RPL individu (Maret dan Mei 2025). Skenario uji belum dijalankan. */
+export const CASE_PB2: CaseStudy = {
+  id: "pb-2",
+  kind: "PB",
+  badge: "PROJECT BASED · 02",
+  title: "Sistem Informasi Manajemen Tugas Akademik Berbasis Web",
+  course: "Rekayasa Perangkat Lunak",
+  year: "2025",
+  role: "Analis kebutuhan & perancang pengujian, individu",
+  toolsLabel: "Teknik & tools",
+  tools: ["Requirement Checklist", "ERD", "Black Box Testing"],
+  situation:
+    "Pengelolaan tugas akademik berpengaruh pada keberhasilan studi mahasiswa. Mahasiswa perlu mengatur banyak tugas, proyek, dan tenggat waktu, sementara dosen perlu memantau dan mengevaluasi perkembangan tugas mahasiswa. Dibutuhkan sistem berbasis web yang membuat pengelolaan tugas lebih terorganisir dan transparan.",
+  task: "Secara individu, saya menyusun dua dokumen RPL: analisis kebutuhan (Maret 2025) dan perancangan pengujian black box (Mei 2025). Targetnya: kebutuhan sistem terdefinisi lengkap, lalu tiap fitur utama punya skenario uji sebelum diimplementasikan.",
+  actions: [
+    { lead: "Menyusun", text: "requirement checklist 24 butir dalam 5 kategori: output, input, proses, performa, dan kontrol." },
+    { lead: "Merinci", text: "8 kebutuhan fungsional, dari manajemen pengguna sampai keamanan data, dan 12 kebutuhan non-fungsional dalam 6 aspek, mis. respons di bawah 3 detik dan 500 pengguna bersamaan." },
+    { lead: "Memodelkan", text: "5 kelompok data utama beserta relasinya ke dalam ERD 6 tabel (Gambar 3.1)." },
+    { lead: "Merancang", text: "14 skenario uji black box untuk 10 area fungsi, termasuk kasus gagal seperti format file tidak valid, akses data mahasiswa lain, dan injeksi SQL (Gambar 3.2)." },
+  ],
+  results: [
+    { value: "24", label: "butir requirement checklist dalam 5 kategori" },
+    { value: "14", label: "skenario uji: 6 kondisi normal, 8 kasus gagal" },
+    { value: "6/8", label: "kebutuhan fungsional punya skenario uji (dievaluasi 2026)" },
+  ],
+  artifacts: [
+    {
+      src: "/images/pb/erd-tugas-akademik.png",
+      width: 2090,
+      height: 1034,
+      figure: "Gambar 3.1",
+      placeholder: "ERD",
+      caption: "ERD Sistem Informasi Manajemen Tugas Akademik: 6 tabel dan 4 relasi; tabel Laporan belum terhubung ke tabel lain (dicatat 2026)",
+    },
+    {
+      figure: "Gambar 3.2",
+      placeholder: "Tabel skenario uji",
+      caption: "Rancangan 14 skenario uji black box (Mei 2025); kolom data uji tidak ditampilkan. Skenario ini belum dijalankan pada sistem.",
+      table: {
+        columns: ["No", "Butir uji", "Kondisi uji", "Hasil yang diharapkan", "Tipe"],
+        rows: [["1", "Registrasi mahasiswa", "Formulir lengkap dan valid", "Akun dibuat, mahasiswa bisa login", "Normal"], ["2", "Registrasi mahasiswa", "Formulir tidak lengkap", "Pesan \"Form tidak lengkap\"", "Gagal"], ["3", "Login", "Kredensial benar", "Diarahkan ke dashboard", "Normal"], ["4", "Login", "Password salah", "Pesan \"Username atau Password salah\"", "Gagal"], ["5", "Login", "Akun nonaktif", "Pesan \"Akun tidak aktif\"", "Gagal"], ["6", "Pembuatan tugas", "Dosen membuat tugas baru", "Tugas muncul di dashboard mahasiswa", "Normal"], ["7", "Pengumpulan tugas", "Unggah file PDF/DOCX valid", "Status berubah \"Terkumpul\"", "Normal"], ["8", "Format file", "Unggah file EXE, BAT, ZIP", "Pesan \"Format file tidak didukung\"", "Gagal"], ["9", "Penilaian tugas", "Dosen beri nilai dan komentar", "Nilai muncul di dashboard mahasiswa", "Normal"], ["10", "Notifikasi tenggat", "Pengingat deadline dikirim", "Notifikasi di dashboard/email", "Normal"], ["11", "Akses tidak sah", "Buka URL tugas mahasiswa lain", "Akses ditolak, ke halaman error", "Gagal"], ["12", "Keamanan data", "Injeksi SQL di form login", "Input ditolak, database tetap utuh", "Gagal"], ["13", "Gangguan koneksi", "Kirim form tanpa jaringan", "Pesan \"Tidak dapat menghubungi server\"", "Gagal"], ["14", "Penghapusan tugas", "Hapus tugas yang sudah bernilai", "Penghapusan ditolak + peringatan", "Gagal"]],
+      },
+    },
+  ],
+  repo: { label: "Dokumen tugas RPL" },
+};
+
+/** CB-2: Kerja Praktek di The Mesa Bali (laporan KP, Desember 2026). Rancangan belum diimplementasikan. */
+export const CASE_CB2: CaseStudy = {
+  id: "cb-2",
+  kind: "CB",
+  badge: "CASE BASED · 02",
+  title: "Redesain Antarmuka Beranda & Menu themesabali.com",
+  course: "Kerja Praktek",
+  year: "2026",
+  role: "IT Trainee divisi IT The Mesa Bali, individu",
+  toolsLabel: "Teknik & tools",
+  tools: ["Evaluasi Heuristik", "PageSpeed Insights", "Figma"],
+  situation:
+    "themesabali.com adalah situs informasi utama The Mesa Bali, bar-club di Berawa, Canggu. Observasi 14 Desember 2026: Beranda seluler memuat 38,1 MB (35,9 MB gambar), poster 2.250 px tampil 277 px, dan 0 dari 23 gambar memakai lazy loading. Skor Performance seluler PageSpeed Insights 42. CSS punya 13 aturan animasi, tetapi 0 berjalan saat digulir. Tombol FOOD MENU dan DRINKS MENU membuka satu folder Google Drive berisi 3 PDF, 18 halaman.",
+  task: "Sebagai IT Trainee di divisi IT, saya menganalisis halaman Beranda dan Menu, lalu merancang ulang antarmukanya sebagai prototipe Figma. Batasan: tanpa implementasi ke situs yang berjalan. Alur reservasi meja, Megatix, dan backend berada di luar ruang lingkup.",
+  actions: [
+    { lead: "Mengukur", text: "Beranda dengan skrip Console Chrome DevTools (emulasi 375 px) dan PageSpeed Insights." },
+    { lead: "Memetakan", text: "7 temuan ke 10 heuristik Nielsen; 3 evaluator menilai keparahan skala 0 sampai 4 secara mandiri." },
+    { lead: "Merumuskan", text: "9 kebutuhan rancangan K-01 s.d. K-09, mis. target sentuh minimal 44 px dan gambar WebP + lazy." },
+    { lead: "Merancang", text: "wireframe, mockup, dan prototipe Beranda serta Menu ukuran 375 dan 1440 px di Figma." },
+  ],
+  results: [
+    { value: "6,6×", label: "tinggi Beranda seluler per layar, turun dari 14× (5.384 vs 11.707 px)" },
+    { value: "0 PDF", label: "menu jadi teks di situs: 6 kategori Food, 8 kategori Drinks" },
+    { value: "9", label: "kebutuhan rancangan K-01 s.d. K-09 dari temuan terukur" },
+  ],
+  artifacts: [
+    {
+      src: "/images/cb/mesa-menu-google-drive.png",
+      width: 1058,
+      height: 429,
+      figure: "Gambar 4.1",
+      placeholder: "Kondisi awal halaman Menu",
+      caption: "Kondisi awal (14 Des 2026): tombol FOOD dan DRINKS MENU membuka satu folder Google Drive berisi 3 berkas PDF",
+    },
+    {
+      src: "/images/cb/mesa-menu-mockup.png",
+      width: 1440,
+      height: 584,
+      figure: "Gambar 4.2",
+      placeholder: "Mockup halaman Menu",
+      caption: "Mockup halaman Menu desktop 1440 px: tab Food/Drinks dan navigasi 6 kategori, isi menu tampil sebagai teks",
+    },
+  ],
+  repo: {
+    label: "Buka prototipe Figma",
+    href: "https://www.figma.com/proto/0YAPqinQcn5IFtapw3H3tJ/Untitled?node-id=39-3532&p=f&t=6P708zvTLVH6gVLj-1&scaling=min-zoom&content-scaling=fixed&pageid=2%3A3&starting-point-node-id=42%3A6592&show-proto-sidebar=1",
+  },
+  note: "Catatan: rancangan belum diimplementasikan, jadi dampak ke ukuran halaman dan waktu muat belum diukur.",
+};
+
+/** Urutan tampil: minimal 2 PB dan 2 CB (syarat tugas). */
+export const CASES_PB: CaseStudy[] = [CASE_PB, CASE_PB2];
+export const CASES_CB: CaseStudy[] = [CASE_CB, CASE_CB2];
