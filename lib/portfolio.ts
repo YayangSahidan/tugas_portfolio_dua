@@ -143,6 +143,8 @@ export interface CaseStudy {
   results: { value: string; label: string }[];
   artifacts: [CaseArtifact, CaseArtifact];
   repo: { label: string; href?: string };
+  /** Tautan dokumen pendukung, tampil sebelum tombol repo. */
+  extraLinks?: { label: string; href: string }[];
   /** Catatan kejujuran (keterbatasan), tampil di bawah tombol tautan. */
   note?: string;
 }
@@ -313,18 +315,18 @@ export const CASE_CB2: CaseStudy = {
     { lead: "Merancang", text: "wireframe, mockup, dan prototipe Beranda serta Menu ukuran 375 dan 1440 px di Figma." },
   ],
   results: [
-    { value: "6,6×", label: "tinggi Beranda seluler per layar, turun dari 14× (5.384 vs 11.707 px)" },
-    { value: "0 PDF", label: "menu jadi teks di situs: 6 kategori Food, 8 kategori Drinks" },
+    { value: "6,6×", label: "tinggi mockup Beranda seluler per layar, turun dari 14× (5.384 vs 11.707 px)" },
+    { value: "0 PDF", label: "menu tampil sebagai teks di rancangan: 6 kategori Food, 8 kategori Drinks" },
     { value: "9", label: "kebutuhan rancangan K-01 s.d. K-09 dari temuan terukur" },
   ],
   artifacts: [
     {
       src: "/images/cb/mesa-menu-google-drive.png",
       width: 1058,
-      height: 429,
+      height: 249,
       figure: "Gambar 4.1",
       placeholder: "Kondisi awal halaman Menu",
-      caption: "Kondisi awal (14 Des 2026): tombol FOOD dan DRINKS MENU membuka satu folder Google Drive berisi 3 berkas PDF",
+      caption: "Kondisi awal (14 Des 2026): tombol FOOD dan DRINKS MENU membuka satu folder Google Drive berisi 3 berkas PDF. Sumber: Laporan KP, Gambar L.4",
     },
     {
       src: "/images/cb/mesa-menu-mockup.png",
@@ -332,7 +334,13 @@ export const CASE_CB2: CaseStudy = {
       height: 584,
       figure: "Gambar 4.2",
       placeholder: "Mockup halaman Menu",
-      caption: "Mockup halaman Menu desktop 1440 px: tab Food/Drinks dan navigasi 6 kategori, isi menu tampil sebagai teks",
+      caption: "Mockup halaman Menu desktop 1440 px: tab Food/Drinks dan navigasi 6 kategori, isi menu tampil sebagai teks. Sumber: potongan Laporan KP, Gambar 4.5",
+    },
+  ],
+  extraLinks: [
+    {
+      label: "Buka laporan KP",
+      href: "https://drive.google.com/file/d/1GTmVnhl98lVbAR8-L7c5SLWrwHVag0m-/view?usp=share_link",
     },
   ],
   repo: {

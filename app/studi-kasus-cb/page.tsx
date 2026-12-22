@@ -47,7 +47,10 @@ function CbCase({ study, level }: { study: CaseStudy; level: 1 | 2 }) {
       </section>
 
       <div className="flex flex-col gap-3">
-        <RepoButton repo={study.repo} />
+        <div className="flex flex-wrap gap-3">
+          {study.extraLinks?.map((link) => <RepoButton key={link.href} repo={link} />)}
+          <RepoButton repo={study.repo} />
+        </div>
         <CaseNote note={study.note} />
       </div>
     </article>
