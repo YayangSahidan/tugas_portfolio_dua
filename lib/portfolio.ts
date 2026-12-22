@@ -392,13 +392,39 @@ export const CERT_FOLDER = {
   href: "https://drive.google.com/drive/folders/1Rl7iP8pLrv6QiJjJ7Ra4q51CH1O5aXZ-?usp=sharing",
 };
 
-/** Seminar dan kegiatan kampus yang berkaitan dengan TI (sertifikat partisipasi). */
-export const ACTIVITIES: { name: string; role: string; organizer: string; date: string }[] = [
-  { name: "INFINITY PROGRESS 2025: Beyond Limits, Within Reach", role: "Peserta expo", organizer: "UKM PROGRESS ITB STIKOM Bali", date: "26 Okt 2025" },
-  { name: "FANTASI 2025 (Fantastic Competition and Seminar HIMAPRODI SI)", role: "Sekretaris panitia & peserta seminar", organizer: "HIMAPRODI Sistem Informasi", date: "20 Mar 2025" },
-  { name: "Seminar Nasional CTF Slashroot 8.0: Secure Today Safe Tomorrow", role: "Peserta", organizer: "UKM KSL ITB STIKOM Bali", date: "8 Nov 2024" },
-  { name: "Webinar Tingkat Nasional SYNOFEST", role: "Peserta", organizer: "UKM SYNTAX ITB STIKOM Bali", date: "8–9 Nov 2024" },
-  { name: "Seminar Nasional INFINITY 2024: Future Career Paths in the Programming World", role: "Peserta", organizer: "UKM PROGRESS ITB STIKOM Bali", date: "27 Okt 2024" },
-  { name: "Mahakarya Multimedia #10: Harmoni Perjalanan Karya", role: "Peserta pameran", organizer: "UKM Multimedia ITB STIKOM Bali", date: "20 Sep 2024" },
-  { name: "RADEON#01: Travel Through Time With Technology", role: "Peserta seminar", organizer: "UKM RADE ITB STIKOM Bali", date: "23 Agu 2024" },
+/** Seminar dan kegiatan kampus yang berkaitan dengan TI (sertifikat partisipasi), tampil sebagai dropdown. */
+export interface ActivityCertificate {
+  src: string;
+  width: number;
+  height: number;
+  /** Diisi bila satu kegiatan punya lebih dari satu sertifikat. */
+  label?: string;
+}
+
+export interface Activity {
+  name: string;
+  role: string;
+  organizer: string;
+  date: string;
+  certificates: ActivityCertificate[];
+}
+
+export const ACTIVITIES: Activity[] = [
+  { name: "INFINITY PROGRESS 2025: Beyond Limits, Within Reach", role: "Peserta expo", organizer: "UKM PROGRESS ITB STIKOM Bali", date: "26 Okt 2025",
+    certificates: [{ src: "/images/sertifikat/kegiatan/infinity-progress-2025.jpg", width: 1400, height: 990 }] },
+  { name: "FANTASI 2025 (Fantastic Competition and Seminar HIMAPRODI SI)", role: "Sekretaris panitia & peserta seminar", organizer: "HIMAPRODI Sistem Informasi", date: "20 Mar 2025",
+    certificates: [
+      { src: "/images/sertifikat/kegiatan/fantasi-2025-sekretaris.jpg", width: 1400, height: 990, label: "Sekretaris panitia" },
+      { src: "/images/sertifikat/kegiatan/fantasi-2025-peserta.jpg", width: 1400, height: 990, label: "Peserta seminar" },
+    ] },
+  { name: "Seminar Nasional CTF Slashroot 8.0: Secure Today Safe Tomorrow", role: "Peserta", organizer: "UKM KSL ITB STIKOM Bali", date: "8 Nov 2024",
+    certificates: [{ src: "/images/sertifikat/kegiatan/slashroot-ctf-8.jpg", width: 1400, height: 990 }] },
+  { name: "Webinar Tingkat Nasional SYNOFEST", role: "Peserta", organizer: "UKM SYNTAX ITB STIKOM Bali", date: "8–9 Nov 2024",
+    certificates: [{ src: "/images/sertifikat/kegiatan/synofest-2024.jpg", width: 1169, height: 827 }] },
+  { name: "Seminar Nasional INFINITY 2024: Future Career Paths in the Programming World", role: "Peserta", organizer: "UKM PROGRESS ITB STIKOM Bali", date: "27 Okt 2024",
+    certificates: [{ src: "/images/sertifikat/kegiatan/infinity-2024.jpg", width: 1263, height: 893 }] },
+  { name: "Mahakarya Multimedia #10: Harmoni Perjalanan Karya", role: "Peserta pameran", organizer: "UKM Multimedia ITB STIKOM Bali", date: "20 Sep 2024",
+    certificates: [{ src: "/images/sertifikat/kegiatan/mahakarya-multimedia-10.jpg", width: 1400, height: 990 }] },
+  { name: "RADEON#01: Travel Through Time With Technology", role: "Peserta seminar", organizer: "UKM RADE ITB STIKOM Bali", date: "23 Agu 2024",
+    certificates: [{ src: "/images/sertifikat/kegiatan/radeon-01.jpg", width: 1263, height: 893 }] },
 ];
