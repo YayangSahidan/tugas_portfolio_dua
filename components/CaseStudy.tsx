@@ -102,7 +102,7 @@ export function ArtifactFigure({ artifact, aspect = "aspect-[16/8]" }: { artifac
                 <tr key={i} className="border-b border-line/60 last:border-0 odd:bg-ink/40">
                   {row.map((cell, j) => {
                     const last = j === row.length - 1;
-                    const tone = last ? (cell === "Normal" ? "font-bold text-sage" : "font-bold text-coral") : j === 0 ? "text-muted" : "";
+                    const tone = last ? (cell === "Normal" || cell === "Lulus" ? "font-bold text-sage" : "font-bold text-coral") : j === 0 ? "text-muted" : "";
                     return (
                       <td key={j} className={`px-3 py-2 align-top ${tone}`}>
                         {cell}

@@ -96,8 +96,8 @@ export const COMPETENCY = [
     title: "Technical",
     icon: "pb" as NavIcon,
     groups: [
-      { label: "Bahasa & framework", items: ["HTML & CSS", "JavaScript", "React / Next.js", "Three.js"] },
-      { label: "Tools", items: ["Git & GitHub", "VS Code", "Chrome DevTools", "PageSpeed Insights"] },
+      { label: "Bahasa & framework", items: ["HTML & CSS", "JavaScript", "React / Next.js", "Three.js", "Java (Swing)"] },
+      { label: "Tools", items: ["Git & GitHub", "VS Code", "Chrome DevTools", "PageSpeed Insights", "MySQL", "NetBeans"] },
     ],
   },
   {
@@ -244,50 +244,52 @@ export const CASE_CB: CaseStudy = {
 };
 
 /** PB-2: dua dokumen tugas RPL individu (Maret dan Mei 2025). Skenario uji belum dijalankan. */
+/** PB-2: UAS Pemrograman Berorientasi Objek (Januari 2026), direvisi dan diuji ulang Desember 2026. */
 export const CASE_PB2: CaseStudy = {
   id: "pb-2",
   kind: "PB",
   badge: "PROJECT BASED · 02",
-  title: "Sistem Informasi Manajemen Tugas Akademik Berbasis Web",
-  course: "Rekayasa Perangkat Lunak",
-  year: "2025",
-  role: "Analis kebutuhan & perancang pengujian, individu",
+  title: "Aplikasi Desktop Data Mata Kuliah (Java Swing + MySQL)",
+  course: "Pemrograman Berorientasi Objek",
+  year: "2026",
+  role: "Programmer, individu",
   toolsLabel: "Teknik & tools",
-  tools: ["Requirement Checklist", "ERD", "Black Box Testing"],
+  tools: ["Java Swing", "MySQL (JDBC)", "NetBeans"],
   situation:
-    "Pengelolaan tugas akademik berpengaruh pada keberhasilan studi mahasiswa. Mahasiswa perlu mengatur banyak tugas, proyek, dan tenggat waktu, sementara dosen perlu memantau dan mengevaluasi perkembangan tugas mahasiswa. Dibutuhkan sistem berbasis web yang membuat pengelolaan tugas lebih terorganisir dan transparan.",
-  task: "Secara individu, saya menyusun dua dokumen RPL: analisis kebutuhan (Maret 2025) dan perancangan pengujian black box (Mei 2025). Targetnya: kebutuhan sistem terdefinisi lengkap, lalu tiap fitur utama punya skenario uji sebelum diimplementasikan.",
+    "Untuk UAS Pemrograman Berorientasi Objek (Januari 2026), saya membangun aplikasi desktop Java yang mengelola data mata kuliah di database MySQL db_akademik: kode, nama, SKS, dan semester. Saat dievaluasi ulang pada Desember 2026, versi UAS punya 3 masalah: JAR hasil build tidak membuka jendela karena method main() kosong, aplikasi berhenti dengan NullPointerException saat database mati, dan semua query SQL bercampur di kelas form.",
+  task: "Secara individu, saya membuat fitur tampil, cari, tambah, edit, dan hapus data. Target revisi: aplikasi terbuka dari JAR, tidak berhenti mendadak saat database mati, kode dipisah sesuai prinsip OOP, dan setiap fitur terbukti lewat uji ke database nyata.",
   actions: [
-    { lead: "Menyusun", text: "requirement checklist 24 butir dalam 5 kategori: output, input, proses, performa, dan kontrol." },
-    { lead: "Merinci", text: "8 kebutuhan fungsional, dari manajemen pengguna sampai keamanan data, dan 12 kebutuhan non-fungsional dalam 6 aspek, mis. respons di bawah 3 detik dan 500 pengguna bersamaan." },
-    { lead: "Memodelkan", text: "5 kelompok data utama beserta relasinya ke dalam ERD 6 tabel (Gambar 3.1)." },
-    { lead: "Merancang", text: "14 skenario uji black box untuk 10 area fungsi, termasuk kasus gagal seperti format file tidak valid, akses data mahasiswa lain, dan injeksi SQL (Gambar 3.2)." },
+    { lead: "Membangun", text: "form Swing di NetBeans dengan 5 fungsi: tampil, cari sambil mengetik, tambah, edit, dan hapus dengan konfirmasi (Gambar 3.1)." },
+    { lead: "Mengamankan", text: "semua query dengan PreparedStatement, sehingga input seperti ' OR '1'='1 dibaca sebagai teks, bukan perintah SQL." },
+    { lead: "Memisahkan", text: "kode menjadi 3 lapisan: form untuk tampilan, model MataKuliah untuk aturan validasi, dan MataKuliahDAO untuk semua SQL." },
+    { lead: "Menguji", text: "14 skenario fungsional ke database nyata, termasuk Kode MK dobel, SKS di luar 1 sampai 6, dan tanda kutip pada nama (Gambar 3.2)." },
   ],
   results: [
-    { value: "24", label: "butir requirement checklist dalam 5 kategori" },
-    { value: "14", label: "skenario uji: 6 kondisi normal, 8 kasus gagal" },
-    { value: "6/8", label: "kebutuhan fungsional punya skenario uji (dievaluasi 2026)" },
+    { value: "14/14", label: "skenario uji fungsional lulus (database nyata, Des 2026)" },
+    { value: "5", label: "fungsi: tampil, cari, tambah, edit, hapus" },
+    { value: "3", label: "lapisan kode terpisah: form, model, DAO (sebelumnya 1 kelas)" },
   ],
   artifacts: [
     {
-      src: "/images/pb/erd-tugas-akademik.png",
-      width: 2090,
-      height: 1034,
+      src: "/images/pb/pbo-data-matakuliah.png",
+      width: 1002,
+      height: 762,
       figure: "Gambar 3.1",
-      placeholder: "ERD",
-      caption: "ERD Sistem Informasi Manajemen Tugas Akademik: 6 tabel dan 4 relasi; tabel Laporan belum terhubung ke tabel lain (dicatat 2026)",
+      placeholder: "Tampilan aplikasi",
+      caption: "Form Data Mata Kuliah saat dijalankan, berisi 8 baris data contoh fiktif (kode CTH)",
     },
     {
       figure: "Gambar 3.2",
-      placeholder: "Tabel skenario uji",
-      caption: "Rancangan 14 skenario uji black box (Mei 2025); kolom data uji tidak ditampilkan. Skenario ini belum dijalankan pada sistem.",
+      placeholder: "Tabel hasil uji",
+      caption: "Hasil 14 skenario uji fungsional pada database MariaDB (22 Des 2026). Data uji dihapus lagi setelah pengujian.",
       table: {
-        columns: ["No", "Butir uji", "Kondisi uji", "Hasil yang diharapkan", "Tipe"],
-        rows: [["1", "Registrasi mahasiswa", "Formulir lengkap dan valid", "Akun dibuat, mahasiswa bisa login", "Normal"], ["2", "Registrasi mahasiswa", "Formulir tidak lengkap", "Pesan \"Form tidak lengkap\"", "Gagal"], ["3", "Login", "Kredensial benar", "Diarahkan ke dashboard", "Normal"], ["4", "Login", "Password salah", "Pesan \"Username atau Password salah\"", "Gagal"], ["5", "Login", "Akun nonaktif", "Pesan \"Akun tidak aktif\"", "Gagal"], ["6", "Pembuatan tugas", "Dosen membuat tugas baru", "Tugas muncul di dashboard mahasiswa", "Normal"], ["7", "Pengumpulan tugas", "Unggah file PDF/DOCX valid", "Status berubah \"Terkumpul\"", "Normal"], ["8", "Format file", "Unggah file EXE, BAT, ZIP", "Pesan \"Format file tidak didukung\"", "Gagal"], ["9", "Penilaian tugas", "Dosen beri nilai dan komentar", "Nilai muncul di dashboard mahasiswa", "Normal"], ["10", "Notifikasi tenggat", "Pengingat deadline dikirim", "Notifikasi di dashboard/email", "Normal"], ["11", "Akses tidak sah", "Buka URL tugas mahasiswa lain", "Akses ditolak, ke halaman error", "Gagal"], ["12", "Keamanan data", "Injeksi SQL di form login", "Input ditolak, database tetap utuh", "Gagal"], ["13", "Gangguan koneksi", "Kirim form tanpa jaringan", "Pesan \"Tidak dapat menghubungi server\"", "Gagal"], ["14", "Penghapusan tugas", "Hapus tugas yang sudah bernilai", "Penghapusan ditolak + peringatan", "Gagal"]],
+        columns: ["No", "Butir uji", "Kondisi uji", "Hasil yang diharapkan", "Hasil"],
+        rows: [["1", "Tampil data", "Buka aplikasi setelah impor SQL", "8 baris data contoh tampil urut kode", "Lulus"], ["2", "Pencarian", "Kata kunci \"basis\" (huruf kecil)", "1 hasil: CTH201 Basis Data", "Lulus"], ["3", "Pencarian", "Kata kunci kode \"CTH3\"", "2 hasil semester 3", "Lulus"], ["4", "Tambah data", "Kode UJI01, SKS 3, semester 5", "Data tersimpan dan bisa dicari", "Lulus"], ["5", "Tambah data", "Kode UJI01 dimasukkan lagi", "Ditolak: \"Kode MK UJI01 sudah dipakai\"", "Lulus"], ["6", "Validasi", "SKS diisi \"tiga\"", "Ditolak: SKS harus berupa angka", "Lulus"], ["7", "Validasi", "SKS 0 dan SKS 7", "Ditolak: SKS harus 1 sampai 6", "Lulus"], ["8", "Validasi", "Semester 9", "Ditolak: Semester harus 1 sampai 8", "Lulus"], ["9", "Validasi", "Kode 11 karakter", "Ditolak: Kode MK maksimal 10 karakter", "Lulus"], ["10", "Validasi", "Nama MK hanya spasi", "Ditolak: Nama MK wajib diisi", "Lulus"], ["11", "Edit data", "UJI01: nama baru, SKS 2, semester 6", "Perubahan tersimpan", "Lulus"], ["12", "Keamanan input", "Pencarian ' OR '1'='1", "Dibaca sebagai teks: 0 hasil", "Lulus"], ["13", "Keamanan input", "Nama MK berisi tanda kutip (Jum'at)", "Tersimpan apa adanya", "Lulus"], ["14", "Hapus data", "Hapus UJI01 dan UJI03", "Data hilang, data contoh tetap 8", "Lulus"]],
       },
     },
   ],
-  repo: { label: "Dokumen tugas RPL" },
+  repo: { label: "Lihat repositori GitHub", href: "https://github.com/YayangSahidan/uas-pbo-matakuliah" },
+  note: "Catatan: versi UAS (Januari 2026) belum memisahkan model dan DAO. Perbaikan dilakukan Desember 2026 dan dicatat di README repositori.",
 };
 
 /** CB-2: Kerja Praktek di The Mesa Bali (laporan KP, Desember 2026). Rancangan belum diimplementasikan. */
