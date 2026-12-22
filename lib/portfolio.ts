@@ -2,8 +2,7 @@
  * Satu sumber konten portofolio Tugas 2 (Pengembangan Portofolio, Prodi SI).
  *
  * Susunan mengikuti Template Baku Prodi SI:
- * 01 Sampul · 02 Profil + Matriks Kompetensi · 03 Karya PB · 04 Studi Kasus CB · 05 Kontak
- * (Halaman Sertifikasi dihapus: belum ada sertifikat yang relevan.)
+ * 01 Sampul · 02 Profil + Matriks Kompetensi · 03 Karya PB · 04 Studi Kasus CB · 05 Sertifikasi · 06 Kontak
  *
  * Teks di dalam [kurung siku] WAJIB diganti dengan data asli.
  * Jangan isi metrik yang tidak benar-benar terukur.
@@ -24,7 +23,8 @@ export const PAGES: PageInfo[] = [
   { href: "/profil", code: "02", title: "Profil & Kompetensi", tab: "profil" },
   { href: "/karya-pb", code: "03", title: "Karya Project Based", tab: "pb" },
   { href: "/studi-kasus-cb", code: "04", title: "Studi Kasus Case Based", tab: "cb" },
-  { href: "/kontak", code: "05", title: "Kontak", tab: "penutup" },
+  { href: "/sertifikasi", code: "05", title: "Sertifikasi", tab: "penutup" },
+  { href: "/kontak", code: "06", title: "Kontak", tab: "penutup" },
 ];
 
 export interface NavItem {
@@ -42,7 +42,16 @@ export const NAV_ITEMS: NavItem[] = [
   { id: "profil", label: "Profil", icon: "profil", href: "/profil" },
   { id: "pb", label: "Karya PB", icon: "pb", href: "/karya-pb" },
   { id: "cb", label: "Studi Kasus CB", icon: "cb", href: "/studi-kasus-cb" },
-  { id: "penutup", label: "Kontak", icon: "daun", href: "/kontak" },
+  {
+    id: "penutup",
+    label: "Kontak",
+    icon: "daun",
+    href: "/kontak",
+    menu: [
+      { label: "Sertifikasi", description: "Sertifikat pelatihan dan kegiatan", href: "/sertifikasi" },
+      { label: "Kontak", description: "Email, LinkedIn, GitHub", href: "/kontak" },
+    ],
+  },
 ];
 
 export const PROFILE = {
@@ -59,6 +68,8 @@ export const PROFILE = {
   batikNote: "Batik Patrakomala, motif bunga batik khas Bandung",
   /** Alasan palet 60-30-10 (dari kain batik), ditampilkan di Beranda. */
   paletteNote: "Palet dari kain batik: latar gelap kain, koral bunga, hijau daun",
+  /** Pilar 3: asal bentuk 5 ikon navigasi. */
+  iconNote: "Ikon navigasi dari ornamen Patrakomala: bunga, kelopak, kuncup, benang sari, dan daun",
   /** Template Blok A: ringkasan eksekutif 3–4 kalimat. */
   executiveSummary: [
     "Saya mahasiswa Sistem Informasi di ITB STIKOM Bali.",
@@ -86,7 +97,7 @@ export const COMPETENCY = [
     icon: "pb" as NavIcon,
     groups: [
       { label: "Bahasa & framework", items: ["HTML & CSS", "JavaScript", "React / Next.js", "Three.js"] },
-      { label: "Tools", items: ["Git & GitHub", "VS Code"] },
+      { label: "Tools", items: ["Git & GitHub", "VS Code", "Chrome DevTools", "PageSpeed Insights"] },
     ],
   },
   {
@@ -94,7 +105,7 @@ export const COMPETENCY = [
     icon: "cb" as NavIcon,
     groups: [
       { label: "Desain antarmuka", items: ["Figma", "Prototyping", "Canva"] },
-      { label: "Analisis sistem", items: ["UML Use Case", "ERD notasi Chen"] },
+      { label: "Analisis sistem", items: ["UML Use Case", "ERD notasi Chen", "Black box testing", "Evaluasi heuristik"] },
     ],
   },
 ];
@@ -332,3 +343,56 @@ export const CASE_CB2: CaseStudy = {
 /** Urutan tampil: minimal 2 PB dan 2 CB (syarat tugas). */
 export const CASES_PB: CaseStudy[] = [CASE_PB, CASE_PB2];
 export const CASES_CB: CaseStudy[] = [CASE_CB, CASE_CB2];
+
+/** 05 · Sertifikasi. Hanya sertifikat yang filenya ada dan relevan dengan Sistem Informasi. */
+export interface Certification {
+  title: string;
+  issuer: string;
+  date: string;
+  credential?: string;
+  detail?: string;
+  src: string;
+  width: number;
+  height: number;
+}
+
+export const CERTIFICATIONS: Certification[] = [
+  {
+    title: "Certificate in Supply Chain Associate",
+    issuer: "Logical Operations",
+    date: "12 Februari 2026",
+    credential: "Credential ID 181045027",
+    src: "/images/sertifikat/sertif-supply-chain.jpg",
+    width: 1400,
+    height: 1082,
+  },
+  {
+    title: "Project Integration Methodology of Excellence",
+    issuer: "Logical Operations",
+    date: "14 Agustus 2025",
+    src: "/images/sertifikat/sertif-pime.jpg",
+    width: 1400,
+    height: 1082,
+  },
+  {
+    title: "Applied Microsoft Office",
+    issuer: "Trust Training Partners (Microsoft Partner), bersama ITB STIKOM Bali",
+    date: "6 Oktober 2024",
+    credential: "No. 24LJ00462",
+    detail: "Skor: Word 2019 90 · Excel 2019 86,67 · PowerPoint 2019 76,67",
+    src: "/images/sertifikat/sertif-microsoft-office.jpg",
+    width: 1400,
+    height: 973,
+  },
+];
+
+/** Seminar dan kegiatan kampus yang berkaitan dengan TI (sertifikat partisipasi). */
+export const ACTIVITIES: { name: string; role: string; organizer: string; date: string }[] = [
+  { name: "INFINITY PROGRESS 2025: Beyond Limits, Within Reach", role: "Peserta expo", organizer: "UKM PROGRESS ITB STIKOM Bali", date: "26 Okt 2025" },
+  { name: "FANTASI 2025 (Fantastic Competition and Seminar HIMAPRODI SI)", role: "Sekretaris panitia & peserta seminar", organizer: "HIMAPRODI Sistem Informasi", date: "20 Mar 2025" },
+  { name: "Seminar Nasional CTF Slashroot 8.0: Secure Today Safe Tomorrow", role: "Peserta", organizer: "UKM KSL ITB STIKOM Bali", date: "8 Nov 2024" },
+  { name: "Webinar Tingkat Nasional SYNOFEST", role: "Peserta", organizer: "UKM SYNTAX ITB STIKOM Bali", date: "8–9 Nov 2024" },
+  { name: "Seminar Nasional INFINITY 2024: Future Career Paths in the Programming World", role: "Peserta", organizer: "UKM PROGRESS ITB STIKOM Bali", date: "27 Okt 2024" },
+  { name: "Mahakarya Multimedia #10: Harmoni Perjalanan Karya", role: "Peserta pameran", organizer: "UKM Multimedia ITB STIKOM Bali", date: "20 Sep 2024" },
+  { name: "RADEON#01: Travel Through Time With Technology", role: "Peserta seminar", organizer: "UKM RADE ITB STIKOM Bali", date: "23 Agu 2024" },
+];

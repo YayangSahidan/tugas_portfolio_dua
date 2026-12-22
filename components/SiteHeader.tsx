@@ -9,7 +9,7 @@ import { FlowerBullet } from "@/components/FlowerBullet";
 
 /**
  * Header dengan icon bar 5 ikon Patrakomala (template Prodi SI: icon bar di bilah atas setiap halaman).
- * Ikon daun langsung menuju halaman Kontak (halaman Sertifikasi dihapus).
+ * Ikon daun membuka menu Sertifikasi dan Kontak.
  */
 export function SiteHeader() {
   const pathname = usePathname();

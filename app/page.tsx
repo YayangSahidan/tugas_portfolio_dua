@@ -56,6 +56,7 @@ export default function BerandaPage() {
             <span className="h-3 w-3 rounded-full bg-sage" />
           </span>
           <p className="max-w-[40ch]">{PROFILE.paletteNote}</p>
+          <p className="max-w-[40ch]">{PROFILE.iconNote}</p>
         </div>
       </section>
     </div>
