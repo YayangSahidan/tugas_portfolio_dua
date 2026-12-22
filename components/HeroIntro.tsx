@@ -78,24 +78,34 @@ export function HeroIntro({
 
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let cancelled = false;
+
     if (reduce) {
-      setHelloCount(hello.length);
-      setNameCount(nameLength);
-      setRoleCount(role.length);
-      setTaglineShown(true);
-      setPhase("static");
-      return;
+      // State diatur lewat microtask, bukan langsung di badan effect (aturan react-hooks/set-state-in-effect)
+      queueMicrotask(() => {
+        if (cancelled) return;
+        setHelloCount(hello.length);
+        setNameCount(nameLength);
+        setRoleCount(role.length);
+        setTaglineShown(true);
+        setPhase("static");
+      });
+      return () => {
+        cancelled = true;
+      };
     }
 
     // Next.js menyimpan halaman yang ditinggalkan (React Activity). Saat Beranda dibuka lagi,
     // mulai dari kosong supaya teks tidak tampil utuh lalu menghilang.
-    setPhase("idle");
-    setHelloCount(0);
-    setNameCount(0);
-    setRoleCount(0);
-    setTaglineShown(false);
+    queueMicrotask(() => {
+      if (cancelled) return;
+      setPhase("idle");
+      setHelloCount(0);
+      setNameCount(0);
+      setRoleCount(0);
+      setTaglineShown(false);
+    });
 
-    let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | undefined;
     const wait = (ms: number) =>
       new Promise<void>((resolve) => {

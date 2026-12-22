@@ -1,4 +1,5 @@
 import { PROFILE } from "@/lib/portfolio";
+import { PatrakomalaBorderStrip } from "@/components/PatrakomalaSvg";
 
 /** Footer template: nama • Prodi SI, plus kontak satu klik dan kanal repositori di setiap halaman. */
 export function SiteFooter() {
@@ -6,7 +7,11 @@ export function SiteFooter() {
   const repo = PROFILE.repository;
   const link = "rounded-sm transition-colors hover:text-coral focus-visible:outline-2 focus-visible:outline-coral";
   return (
-    <footer className="border-t border-line">
+    <footer>
+      {/* Pita tepi kain yang sama dengan bawah header: membingkai halaman atas dan bawah */}
+      <div className="bg-coral">
+        <PatrakomalaBorderStrip count={40} className="text-ink" />
+      </div>
       <div className="mx-auto flex w-full max-w-[1280px] flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 py-5 font-label text-[13px] text-muted md:px-12">
         <span>
           {PROFILE.fullName} • {PROFILE.program}

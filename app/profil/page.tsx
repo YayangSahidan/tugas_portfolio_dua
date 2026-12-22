@@ -28,7 +28,7 @@ export default function ProfilPage() {
         {COMPETENCY.map((block) => (
           <section key={block.title} className="rounded-2xl border border-line bg-card p-6 md:p-8">
             <h2 className="flex items-center gap-3">
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl border-[1.5px] border-coral text-coral">
+              <span className="flex h-11 w-11 items-center justify-center rounded-xl border-[1.5px] border-coral bg-coral text-ink">
                 <PatrakomalaIcon name={block.icon} />
               </span>
               <span className="text-xl font-bold">{block.title}</span>

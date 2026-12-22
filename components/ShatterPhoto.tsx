@@ -210,17 +210,27 @@ export function ShatterPhoto({
   useEffect(() => {
     const host = hostRef.current;
     if (!host) return;
+    let disposed = false;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setPhase("done");
-      setCanvasGone(true);
-      return;
+      // State diatur lewat microtask, bukan langsung di badan effect (aturan react-hooks/set-state-in-effect)
+      queueMicrotask(() => {
+        if (disposed) return;
+        setPhase("done");
+        setCanvasGone(true);
+      });
+      return () => {
+        disposed = true;
+      };
     }
 
-    // Saat Beranda dibuka lagi (halaman disimpan Next.js), sembunyikan foto dulu lalu ulangi animasinya
-    setPhase("loading");
-    setCanvasGone(false);
+    // Saat Beranda dibuka lagi (halaman disimpan Next.js), sembunyikan foto dulu lalu ulangi animasinya.
+    // Microtask ini antre lebih dulu daripada langkah animasi di bawah, jadi urutannya tetap sama.
+    queueMicrotask(() => {
+      if (disposed) return;
+      setPhase("loading");
+      setCanvasGone(false);
+    });
 
-    let disposed = false;
     let raf = 0;
     // Animasi baru dimulai saat foto terlihat di layar
     const visible = whenInView(host, { threshold: 0.35 });

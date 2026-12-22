@@ -49,8 +49,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </a>
         <SiteHeader />
 
-        {/* Pilar 1: motif Patrakomala sebagai garis pemisah bagian */}
-        <PatrakomalaBorderStrip count={40} className="text-rust/60" />
+        {/* Pilar 1: motif Patrakomala sebagai pita tepi kain (aksen 10% dari aturan 60-30-10) */}
+        <div className="bg-coral">
+          <PatrakomalaBorderStrip count={40} className="text-ink" />
+        </div>
 
         <main id="isi" className="relative flex-1 overflow-hidden">
           {/* Pilar 1: watermark sudut beropasitas rendah (4–7%) */}

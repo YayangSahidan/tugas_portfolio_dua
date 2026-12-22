@@ -16,7 +16,7 @@ export function CaseHeader({ study, level = 1 }: { study: CaseStudy; level?: 1 |
       <div className="flex flex-wrap items-center gap-2.5">
         <span className="font-label text-[13px] text-muted">_{study.toolsLabel.toLowerCase()}</span>
         {study.tools.map((tool) => (
-          <span key={tool} className="rounded-full border-[1.5px] border-sage px-3.5 py-1 text-[13px] text-sage">
+          <span key={tool} className="rounded-full border-[1.5px] border-sage bg-sage px-3.5 py-1 text-[13px] font-bold text-ink">
             {tool}
           </span>
         ))}
@@ -29,7 +29,7 @@ export function CaseHeader({ study, level = 1 }: { study: CaseStudy; level?: 1 |
 export function StarMarker({ letter, filled = false }: { letter: string; filled?: boolean }) {
   return (
     <span
-      className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-[16px_16px_16px_3px] border-[1.5px] border-coral font-label font-bold ${filled ? "bg-coral text-ink" : "text-coral"}`}
+      className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-[16px_16px_16px_3px] border-[1.5px] font-label font-bold text-ink ${filled ? "border-coral bg-coral" : "border-sage bg-sage"}`}
       aria-hidden="true"
     >
       {letter}
@@ -72,9 +72,9 @@ export function ResultCards({ results, stacked = false }: { results: CaseStudy["
   return (
     <div className={`grid gap-3 ${cols}`}>
       {results.map((r, i) => (
-        <div key={i} className="flex flex-col gap-1 rounded-xl border border-line bg-card p-3.5">
-          <span className="text-2xl font-bold text-coral md:text-[28px]">{r.value}</span>
-          <span className="break-words font-label text-[13px] leading-snug text-muted">{r.label}</span>
+        <div key={i} className="flex flex-col gap-1 rounded-xl border border-coral bg-coral p-3.5 text-ink">
+          <span className="text-2xl font-bold md:text-[28px]">{r.value}</span>
+          <span className="break-words font-label text-[13px] leading-snug">{r.label}</span>
         </div>
       ))}
     </div>
@@ -141,7 +141,7 @@ export function RepoButton({ repo }: { repo: CaseStudy["repo"] }) {
       href={repo.href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center gap-2.5 self-start rounded-full border-[1.5px] border-coral px-5 py-3 text-sm font-bold text-coral transition-colors hover:bg-coral hover:text-ink focus-visible:outline-2 focus-visible:outline-coral"
+      className="inline-flex items-center gap-2.5 self-start rounded-full border-[1.5px] border-coral bg-coral px-5 py-3 text-sm font-bold text-ink transition-colors hover:bg-transparent hover:text-coral focus-visible:outline-2 focus-visible:outline-coral"
     >
       {repo.label}
       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
