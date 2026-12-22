@@ -386,6 +386,12 @@ export const CERTIFICATIONS: Certification[] = [
   },
 ];
 
+/** Folder Google Drive berisi file asli semua sertifikat (akses: hanya lihat). */
+export const CERT_FOLDER = {
+  label: "Lihat semua sertifikat di Google Drive",
+  href: "https://drive.google.com/drive/folders/1Rl7iP8pLrv6QiJjJ7Ra4q51CH1O5aXZ-?usp=sharing",
+};
+
 /** Seminar dan kegiatan kampus yang berkaitan dengan TI (sertifikat partisipasi). */
 export const ACTIVITIES: { name: string; role: string; organizer: string; date: string }[] = [
   { name: "INFINITY PROGRESS 2025: Beyond Limits, Within Reach", role: "Peserta expo", organizer: "UKM PROGRESS ITB STIKOM Bali", date: "26 Okt 2025" },

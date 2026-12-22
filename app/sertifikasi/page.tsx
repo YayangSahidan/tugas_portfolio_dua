@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ACTIVITIES, CERTIFICATIONS } from "@/lib/portfolio";
+import { ACTIVITIES, CERT_FOLDER, CERTIFICATIONS } from "@/lib/portfolio";
 import { FlowerBullet } from "@/components/FlowerBullet";
+import { RepoButton } from "@/components/CaseStudy";
 import { PatrakomalaDivider } from "@/components/PatrakomalaDivider";
 
 export const metadata: Metadata = { title: "Sertifikasi" };
@@ -33,6 +34,8 @@ export default function SertifikasiPage() {
           </article>
         ))}
       </section>
+
+      <RepoButton repo={CERT_FOLDER} />
 
       <PatrakomalaDivider />
 
